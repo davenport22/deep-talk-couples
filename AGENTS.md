@@ -19,7 +19,10 @@ Couples conversation game — open source, self-hosted, privacy-first. Co-develo
 deep-talk-couples/
 ├── src/                  # Production source
 │   └── talk-deeper-v3.html   # v3 baseline (single-file, runnable)
-├── data/                 # Extracted content (JSON, TSV) — when we split it out
+├── data/                 # Extracted card content
+│   ├── cards.json           # All 292 cards (JSON)
+│   ├── cards.schema.json    # JSON Schema for validation
+│   └── README.md
 ├── docs/                 # Design notes, vision, content guidelines
 ├── .github/              # Issue templates, workflows
 └── AGENTS.md             # This file

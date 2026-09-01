@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davenport22/deep-talk-couples/schema/cards.json",
+  "title": "Deep Talk Couples — Card",
+  "description": "A single question card. Used by all decks.",
+  "type": "object",
+  "required": ["id", "deck", "category", "intensity", "question"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(pt|dt|fr)-[a-z]+-\\d{3}$",
+      "description": "Stable identifier: deck-category-number"
+    },
+    "deck": {
+      "type": "string",
+      "enum": ["pt", "dt", "fr"],
+      "description": "Deck code: pt=Pillow Talk, dt=Deep Talk, fr=Feuer"
+    },
+    "category": {
+      "type": "string",
+      "description": "Category slug within deck (e.g. 'about', 'flirt')"
+    },
+    "categoryLabel": {
+      "type": "string",
+      "description": "Human-readable category name (e.g. 'Über dich')"
+    },
+    "intensity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "1=leicht, 2=offen, 3=persönlich, 4=verletzlich, 5=kompromisslos"
+    },
+    "action": {
+      "type": "boolean",
+      "default": false,
+      "description": "True if card requires an action (touch, undress, etc.)"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 5,
+      "description": "The card's question or prompt text"
+    }
+  }
+}

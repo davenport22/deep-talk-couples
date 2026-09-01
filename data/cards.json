@@ -1,0 +1,2630 @@
+[
+  {
+    "id": "pt-about-001",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was bist du heimlich richtig stolz auf, obwohl du kaum darüber redest?"
+  },
+  {
+    "id": "pt-about-002",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welche Version von dir bist du gerade dabei zu werden?"
+  },
+  {
+    "id": "pt-about-003",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Wann fühlst du dich am meisten wie du selbst?"
+  },
+  {
+    "id": "pt-about-004",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welche Überzeugung hast du heute, die du vor fünf Jahren nicht hattest?"
+  },
+  {
+    "id": "pt-about-005",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was willst du seit Langem tun und redest dir ein, noch nicht bereit zu sein?"
+  },
+  {
+    "id": "pt-about-006",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welche Angst würdest du im nächsten Jahr am liebsten loswerden?"
+  },
+  {
+    "id": "pt-about-007",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was würde dein jüngeres Ich an dir heute beneiden?"
+  },
+  {
+    "id": "pt-about-008",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was wünschst du dir, dass andere über dich verstehen, ohne dass du es erklären musst?"
+  },
+  {
+    "id": "pt-about-009",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Wie sieht ein wirklich erfüllter Tag für dich aus?"
+  },
+  {
+    "id": "pt-about-010",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welche kleine Gewohnheit sagt viel darüber aus, wer du bist?"
+  },
+  {
+    "id": "pt-about-011",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Gibt es eine Version deines Lebens, die du aufgegeben hast? Vermisst du sie?"
+  },
+  {
+    "id": "pt-about-012",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Wann hast du dich zuletzt selbst überrascht?"
+  },
+  {
+    "id": "pt-about-013",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was ist deine am meisten unterschätzte Eigenschaft?"
+  },
+  {
+    "id": "pt-about-014",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was für ein alter Mensch willst du werden?"
+  },
+  {
+    "id": "pt-about-015",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welchen Traum trägst du seit Jahren still mit dir?"
+  },
+  {
+    "id": "pt-about-016",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Wie willst du von den Menschen erinnert werden, die dir am nächsten stehen?"
+  },
+  {
+    "id": "pt-about-017",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "In welchem Bereich bist du dir selbst gegenüber am härtesten?"
+  },
+  {
+    "id": "pt-about-018",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was hast du an dir verändert, weil jemand anderes es sich gewünscht hat?"
+  },
+  {
+    "id": "pt-about-019",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welche Entscheidung von dir würden die meisten Menschen nicht verstehen?"
+  },
+  {
+    "id": "pt-about-020",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was tust du, wenn niemand von dir etwas erwartet?"
+  },
+  {
+    "id": "pt-about-021",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welcher Teil deines Alltags fühlt sich fremd an?"
+  },
+  {
+    "id": "pt-about-022",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Was hältst du am Laufen, obwohl es dich auslaugt?"
+  },
+  {
+    "id": "pt-about-023",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Wann warst du zuletzt richtig stolz auf dich, ohne es jemandem zu erzählen?"
+  },
+  {
+    "id": "pt-about-024",
+    "deck": "pt",
+    "category": "about",
+    "categoryLabel": "Über dich",
+    "intensity": 2,
+    "action": false,
+    "question": "Welche Eigenschaft an dir hast du von jemandem übernommen, den du bewunderst?"
+  },
+  {
+    "id": "pt-past-001",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welcher Moment in deinem Leben hat alles verändert, über den du kaum sprichst?"
+  },
+  {
+    "id": "pt-past-002",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Erzähl von einem Moment, in dem du vollkommen glücklich warst."
+  },
+  {
+    "id": "pt-past-003",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Was war die schwerste Entscheidung deines Lebens? Würdest du sie wieder so treffen?"
+  },
+  {
+    "id": "pt-past-004",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Wer war der einflussreichste Mensch in deinem Leben vor deinem 18. Geburtstag?"
+  },
+  {
+    "id": "pt-past-005",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welches Kapitel deines Lebens würdest du nochmal lesen?"
+  },
+  {
+    "id": "pt-past-006",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Gibt es etwas, das du bereust, jemandem nicht gesagt zu haben?"
+  },
+  {
+    "id": "pt-past-007",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du dich am verlorensten gefühlt und wie hast du zurückgefunden?"
+  },
+  {
+    "id": "pt-past-008",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welcher Ort hat eine dauerhafte Spur in dir hinterlassen?"
+  },
+  {
+    "id": "pt-past-009",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Erzähl von einer Freundschaft, die geprägt hat, wer du bist."
+  },
+  {
+    "id": "pt-past-010",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Was war das Mutigste, das du je getan hast?"
+  },
+  {
+    "id": "pt-past-011",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welchen Wendepunkt hast du erst viel später als solchen erkannt?"
+  },
+  {
+    "id": "pt-past-012",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du zuletzt geweint und warum?"
+  },
+  {
+    "id": "pt-past-013",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Gibt es einen Fehler, der sich später als richtige Entscheidung herausgestellt hat?"
+  },
+  {
+    "id": "pt-past-014",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welchen Moment würdest du nochmal erleben, nicht um ihn zu ändern, nur um ihn zu fühlen?"
+  },
+  {
+    "id": "pt-past-015",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Phase deines Lebens würdest du nie wieder durchmachen wollen?"
+  },
+  {
+    "id": "pt-past-016",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Erfahrung hat dich am meisten wachsen lassen, auch wenn sie wehgetan hat?"
+  },
+  {
+    "id": "pt-past-017",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du gedacht: Das ist es, dafür lebe ich?"
+  },
+  {
+    "id": "pt-past-018",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welchen Menschen aus deiner Vergangenheit würdest du gerne einmal wiedersehen?"
+  },
+  {
+    "id": "pt-past-019",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Was hast du zu spät verstanden?"
+  },
+  {
+    "id": "pt-past-020",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Welchen Abschied hast du nie richtig zu Ende gebracht?"
+  },
+  {
+    "id": "pt-past-021",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Was war der Moment, in dem du zum ersten Mal erwachsen sein musstest?"
+  },
+  {
+    "id": "pt-past-022",
+    "deck": "pt",
+    "category": "past",
+    "categoryLabel": "Vergangene Momente",
+    "intensity": 3,
+    "action": false,
+    "question": "Wovon hast du dich verabschiedet, ohne es zu merken?"
+  },
+  {
+    "id": "pt-rel-001",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was war der Moment, in dem du gemerkt hast, dass das hier echt ist?"
+  },
+  {
+    "id": "pt-rel-002",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was tue ich, das dich am meisten geliebt fühlen lässt?"
+  },
+  {
+    "id": "pt-rel-003",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Gibt es etwas über dein Empfinden in unserer Beziehung, das du nie ausgesprochen hast?"
+  },
+  {
+    "id": "pt-rel-004",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was bedeutet Zuhause für dich und wie viel davon bin ich?"
+  },
+  {
+    "id": "pt-rel-005",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was würdest du dir wünschen, dass wir öfter zusammen tun?"
+  },
+  {
+    "id": "pt-rel-006",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Wofür bist du in unserer Beziehung gerade am dankbarsten?"
+  },
+  {
+    "id": "pt-rel-007",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was wolltest du mir schon länger sagen und wusstest nicht wie?"
+  },
+  {
+    "id": "pt-rel-008",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Wie haben wir uns gegenseitig verändert?"
+  },
+  {
+    "id": "pt-rel-009",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "In welchen Momenten fühlst du dich mir am nächsten?"
+  },
+  {
+    "id": "pt-rel-010",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Welchen Traum für unsere Zukunft habe ich noch nie von dir gehört?"
+  },
+  {
+    "id": "pt-rel-011",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was ist unsere größte Stärke als Paar?"
+  },
+  {
+    "id": "pt-rel-012",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Gibt es etwas, das du von mir brauchst und nicht bekommst?"
+  },
+  {
+    "id": "pt-rel-013",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was kann ich gerade konkret tun, um dich zu unterstützen?"
+  },
+  {
+    "id": "pt-rel-014",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Wie gehen wir mit Konflikten um und was würdest du ändern?"
+  },
+  {
+    "id": "pt-rel-015",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was bewunderst du an mir, das du nie laut gesagt hast?"
+  },
+  {
+    "id": "pt-rel-016",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was ist deine liebste Erinnerung an uns?"
+  },
+  {
+    "id": "pt-rel-017",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Wie hat sich dein Bild von Liebe durch uns verändert?"
+  },
+  {
+    "id": "pt-rel-018",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Wovor hast du in unserer Beziehung Angst?"
+  },
+  {
+    "id": "pt-rel-019",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was würdest du an uns ändern, wenn es keine Konsequenzen hätte?"
+  },
+  {
+    "id": "pt-rel-020",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du dich zuletzt von mir übersehen gefühlt?"
+  },
+  {
+    "id": "pt-rel-021",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Welches Ritual würdest du gerne bei uns einführen?"
+  },
+  {
+    "id": "pt-rel-022",
+    "deck": "pt",
+    "category": "rel",
+    "categoryLabel": "Beziehung",
+    "intensity": 3,
+    "action": false,
+    "question": "Was hältst du zurück, weil du denkst, es wäre zu viel?"
+  },
+  {
+    "id": "pt-pillow-001",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Woran denkst du, wenn du nicht schlafen kannst?"
+  },
+  {
+    "id": "pt-pillow-002",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Erzähl von einer Fantasie, die du noch mit niemandem geteilt hast."
+  },
+  {
+    "id": "pt-pillow-003",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was bedeutet Intimität für dich jenseits des Körperlichen?"
+  },
+  {
+    "id": "pt-pillow-004",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was lässt dich dich vollkommen sicher fühlen?"
+  },
+  {
+    "id": "pt-pillow-005",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Welches Geheimnis könntest du heute Nacht eigentlich loslassen?"
+  },
+  {
+    "id": "pt-pillow-006",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wann fühlst du dich am verletzlichsten und ist das beängstigend oder befreiend?"
+  },
+  {
+    "id": "pt-pillow-007",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was würdest du im Dunkeln sagen, was du tagsüber nicht aussprichst?"
+  },
+  {
+    "id": "pt-pillow-008",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was lässt dich dich wirklich gesehen fühlen?"
+  },
+  {
+    "id": "pt-pillow-009",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Gibt es eine Version von dir, die nur nachts zum Vorschein kommt?"
+  },
+  {
+    "id": "pt-pillow-010",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Welche Sehnsucht trägst du, die du dir selbst selten eingestehst?"
+  },
+  {
+    "id": "pt-pillow-011",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was würdest du tun, wenn niemand urteilt?"
+  },
+  {
+    "id": "pt-pillow-012",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was wünschst du dir, dass dich jemand öfter fragt?"
+  },
+  {
+    "id": "pt-pillow-013",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Woran merkst du, dass du jemandem wirklich vertraust?"
+  },
+  {
+    "id": "pt-pillow-014",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was ist das Ehrlichste, das du gerade über dich sagen könntest?"
+  },
+  {
+    "id": "pt-pillow-015",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was soll dir jemand zuflüstern, wenn du einen schweren Abend hast?"
+  },
+  {
+    "id": "pt-pillow-016",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Welchen Teil von dir hast du mir noch nicht wirklich gezeigt?"
+  },
+  {
+    "id": "pt-pillow-017",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Gibt es etwas, das du mich fragen wolltest und dich nicht getraut hast?"
+  },
+  {
+    "id": "pt-pillow-018",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was brauchst du mehr davon: Geborgenheit, Abenteuer, Ehrlichkeit oder Stille?"
+  },
+  {
+    "id": "pt-pillow-019",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was macht dich einsam, auch wenn jemand neben dir liegt?"
+  },
+  {
+    "id": "pt-pillow-020",
+    "deck": "pt",
+    "category": "pillow",
+    "categoryLabel": "Pillow Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wovon träumst du, wenn du dir alles erlauben dürftest?"
+  },
+  {
+    "id": "pt-rnd-001",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Wenn du morgen aufwachst und eine Sache ist anders, was wäre das?"
+  },
+  {
+    "id": "pt-rnd-002",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist das Interessanteste an dir, das ein Fremder nie vermuten würde?"
+  },
+  {
+    "id": "pt-rnd-003",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Mit welchen drei Menschen aus der Geschichte würdest du essen gehen?"
+  },
+  {
+    "id": "pt-rnd-004",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was würdest du mit einer komplett freien Woche anfangen?"
+  },
+  {
+    "id": "pt-rnd-005",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Welchen Song könntest du einen ganzen Tag auf Repeat hören?"
+  },
+  {
+    "id": "pt-rnd-006",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "In welcher Stadt würdest du für immer leben, wenn du müsstest?"
+  },
+  {
+    "id": "pt-rnd-007",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist das Lächerlichste, das du je geglaubt hast?"
+  },
+  {
+    "id": "pt-rnd-008",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Welcher Film oder welches Buch hat verändert, wie du die Welt siehst?"
+  },
+  {
+    "id": "pt-rnd-009",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Wie würde deine Autobiografie heißen?"
+  },
+  {
+    "id": "pt-rnd-010",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was würdest du tun, wenn Geld keine Rolle spielt?"
+  },
+  {
+    "id": "pt-rnd-011",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was steht ganz oben auf deiner Bucket List?"
+  },
+  {
+    "id": "pt-rnd-012",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was gilt als normal, das du wirklich nicht verstehst?"
+  },
+  {
+    "id": "pt-rnd-013",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Worüber würdest du morgen einen Kurs geben können?"
+  },
+  {
+    "id": "pt-rnd-014",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist das seltsamste Kompliment, das du je bekommen hast?"
+  },
+  {
+    "id": "pt-rnd-015",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist deine kontroverseste Meinung über Essen?"
+  },
+  {
+    "id": "pt-rnd-016",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche Superkraft hättest du gerne und warum genau die?"
+  },
+  {
+    "id": "pt-rnd-017",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Welches Tier wärst du und warum passt das?"
+  },
+  {
+    "id": "pt-rnd-018",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was würdest du aus der Geschichte streichen, wenn du könntest?"
+  },
+  {
+    "id": "pt-rnd-019",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche App auf deinem Handy verrät am meisten über dich?"
+  },
+  {
+    "id": "pt-rnd-020",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was war der beste spontane Trip deines Lebens?"
+  },
+  {
+    "id": "pt-rnd-021",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist dein absurdester Aberglaube?"
+  },
+  {
+    "id": "pt-rnd-022",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Welches Talent hast du, das kaum jemand kennt?"
+  },
+  {
+    "id": "pt-rnd-023",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Was war deine peinlichste Teenagerphase?"
+  },
+  {
+    "id": "pt-rnd-024",
+    "deck": "pt",
+    "category": "rnd",
+    "categoryLabel": "Spontan",
+    "intensity": 1,
+    "action": false,
+    "question": "Wovon hast du zu viel und wovon zu wenig in deinem Leben?"
+  },
+  {
+    "id": "dt-nice-001",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was war die lustigste Situation, in der du je gelandet bist?"
+  },
+  {
+    "id": "dt-nice-002",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche Kindheitserinnerung bringt dich immer noch zum Lachen?"
+  },
+  {
+    "id": "dt-nice-003",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welches Gericht nimmst du mit auf die einsame Insel?"
+  },
+  {
+    "id": "dt-nice-004",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was war das Wildeste, das du spontan getan hast?"
+  },
+  {
+    "id": "dt-nice-005",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche Musik hörst du, wenn niemand zuschaut?"
+  },
+  {
+    "id": "dt-nice-006",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist dein seltsamster Traum gewesen?"
+  },
+  {
+    "id": "dt-nice-007",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Wenn du eine neue Identität wählen müsstest: Name und Beruf?"
+  },
+  {
+    "id": "dt-nice-008",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche Fähigkeit wolltest du als Kind unbedingt haben?"
+  },
+  {
+    "id": "dt-nice-009",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist das Netteste, das ein Fremder je für dich getan hat?"
+  },
+  {
+    "id": "dt-nice-010",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Womit bringst du andere zuverlässig zum Lachen?"
+  },
+  {
+    "id": "dt-nice-011",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Auf welche Sache in deiner Wohnung könntest du nicht verzichten?"
+  },
+  {
+    "id": "dt-nice-012",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welcher Ort auf der Welt hat dich am meisten beeindruckt?"
+  },
+  {
+    "id": "dt-nice-013",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist das Beste, das dir diese Woche passiert ist?"
+  },
+  {
+    "id": "dt-nice-014",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist der erste Gedanke, den du morgens hast?"
+  },
+  {
+    "id": "dt-nice-015",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was ist deine liebste Art, Zeit zu verschwenden?"
+  },
+  {
+    "id": "dt-nice-016",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welches Hobby hast du aufgegeben und vermisst es heimlich?"
+  },
+  {
+    "id": "dt-nice-017",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was wäre dein perfektes Wochenende?"
+  },
+  {
+    "id": "dt-nice-018",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was machst du, wenn du schlechte Laune hast und es niemandem zeigen willst?"
+  },
+  {
+    "id": "dt-nice-019",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche Serie oder welches Buch hast du mehrfach durchgezogen?"
+  },
+  {
+    "id": "dt-nice-020",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Wofür gibst du zu viel Geld aus?"
+  },
+  {
+    "id": "dt-nice-021",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was hast du zuletzt zum ersten Mal gemacht?"
+  },
+  {
+    "id": "dt-nice-022",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Welche Frage würdest du gern jedem stellen, den du kennenlernst?"
+  },
+  {
+    "id": "dt-nice-023",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was findest du an dir körperlich am angenehmsten?"
+  },
+  {
+    "id": "dt-nice-024",
+    "deck": "dt",
+    "category": "nice",
+    "categoryLabel": "Nice to Know",
+    "intensity": 1,
+    "action": false,
+    "question": "Was war dein bester Fehlkauf?"
+  },
+  {
+    "id": "dt-ask-001",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Meinung von dir teilen die meisten in deinem Umfeld nicht?"
+  },
+  {
+    "id": "dt-ask-002",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du dich zuletzt wirklich unverstanden gefühlt?"
+  },
+  {
+    "id": "dt-ask-003",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welchen Teil deiner Persönlichkeit versteckst du im Alltag?"
+  },
+  {
+    "id": "dt-ask-004",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Was nagt an dir, ohne dass du es aussprichst?"
+  },
+  {
+    "id": "dt-ask-005",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Worüber machst du dir aktuell die meisten Gedanken?"
+  },
+  {
+    "id": "dt-ask-006",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du jemanden enttäuscht und wie gehst du heute damit um?"
+  },
+  {
+    "id": "dt-ask-007",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Erwartung von anderen empfindest du als erdrückend?"
+  },
+  {
+    "id": "dt-ask-008",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann fühlst du dich am unsichersten und was hilft dann?"
+  },
+  {
+    "id": "dt-ask-009",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Grenze überschreitest du bei dir selbst immer wieder?"
+  },
+  {
+    "id": "dt-ask-010",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Was an dir hast du noch nicht vollständig akzeptiert?"
+  },
+  {
+    "id": "dt-ask-011",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wovor hast du mehr Angst: zu scheitern oder es nicht zu versuchen?"
+  },
+  {
+    "id": "dt-ask-012",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Rolle in deinem Leben fühlt sich nicht ganz echt an?"
+  },
+  {
+    "id": "dt-ask-013",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Lüge erzählst du dir selbst manchmal?"
+  },
+  {
+    "id": "dt-ask-014",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Womit vergleichst du dich, obwohl es dir nichts bringt?"
+  },
+  {
+    "id": "dt-ask-015",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Emotion fällt dir am schwersten zu zeigen?"
+  },
+  {
+    "id": "dt-ask-016",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du zuletzt um Hilfe gebeten und wie hat es sich angefühlt?"
+  },
+  {
+    "id": "dt-ask-017",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Entscheidung hast du innerlich noch nicht abgeschlossen?"
+  },
+  {
+    "id": "dt-ask-018",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann wirst du defensiv und weißt gleichzeitig, dass der andere recht hat?"
+  },
+  {
+    "id": "dt-ask-019",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Was erwartest du von anderen, das du selbst nicht einhältst?"
+  },
+  {
+    "id": "dt-ask-020",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Was würdest du nie zugeben, außer heute?"
+  },
+  {
+    "id": "dt-ask-021",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Bei welchem Thema machst du innerlich sofort zu?"
+  },
+  {
+    "id": "dt-ask-022",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wem gibst du zu viel Energie und bekommst zu wenig zurück?"
+  },
+  {
+    "id": "dt-ask-023",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Was hältst du für deine größte Ausrede?"
+  },
+  {
+    "id": "dt-ask-024",
+    "deck": "dt",
+    "category": "ask",
+    "categoryLabel": "Ask me Anything",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du zuletzt gelogen und warum?"
+  },
+  {
+    "id": "dt-deep-001",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was macht dein Leben für dich bedeutsam?"
+  },
+  {
+    "id": "dt-deep-002",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wovor hast du am meisten Angst, wenn du an deine Zukunft denkst?"
+  },
+  {
+    "id": "dt-deep-003",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was würdest du tun, wenn du wüsstest, dass du nicht scheitern kannst?"
+  },
+  {
+    "id": "dt-deep-004",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wann hast du dich zuletzt wirklich frei gefühlt?"
+  },
+  {
+    "id": "dt-deep-005",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was ist der Preis, den du für dein jetziges Leben zahlst?"
+  },
+  {
+    "id": "dt-deep-006",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was möchtest du erleben, bevor du stirbst?"
+  },
+  {
+    "id": "dt-deep-007",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was glaubst du, werden Menschen nach deinem Tod über dich sagen?"
+  },
+  {
+    "id": "dt-deep-008",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was war das Schwierigste, das du über dich selbst herausgefunden hast?"
+  },
+  {
+    "id": "dt-deep-009",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wann fühlst du dich mit etwas Größerem verbunden als dir selbst?"
+  },
+  {
+    "id": "dt-deep-010",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was hast du noch nie laut gesagt, obwohl du es weißt?"
+  },
+  {
+    "id": "dt-deep-011",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wer bist du, wenn niemand zuschaut, und wer, wenn alle schauen?"
+  },
+  {
+    "id": "dt-deep-012",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was ist der tiefste Widerspruch in dir?"
+  },
+  {
+    "id": "dt-deep-013",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was hast du dir selbst noch nicht vergeben?"
+  },
+  {
+    "id": "dt-deep-014",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Welche Version von dir hast du aufgegeben, um dazuzugehören?"
+  },
+  {
+    "id": "dt-deep-015",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was fehlt dir, das du dir selbst nicht gibst?"
+  },
+  {
+    "id": "dt-deep-016",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wem schuldest du ein ehrliches Gespräch?"
+  },
+  {
+    "id": "dt-deep-017",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wann warst du dir zuletzt treu, auch wenn es unbequem war?"
+  },
+  {
+    "id": "dt-deep-018",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Wie wäre dein Leben, wenn dir die Meinung anderer egal wäre?"
+  },
+  {
+    "id": "dt-deep-019",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was liebst du an dir ohne jede Einschränkung?"
+  },
+  {
+    "id": "dt-deep-020",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was ist das Ehrlichste, das du über deine Lebensrichtung sagen kannst?"
+  },
+  {
+    "id": "dt-deep-021",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was würde dein Ich in 20 Jahren dir jetzt sagen?"
+  },
+  {
+    "id": "dt-deep-022",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was ist die größte Wahrheit, die du über das Leben gelernt hast?"
+  },
+  {
+    "id": "dt-deep-023",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was in deinem Leben ist reine Gewohnheit und keine Entscheidung mehr?"
+  },
+  {
+    "id": "dt-deep-024",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Welchen Schmerz trägst du, den niemand sieht?"
+  },
+  {
+    "id": "dt-deep-025",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was würdest du bereuen, wenn morgen Schluss wäre?"
+  },
+  {
+    "id": "dt-deep-026",
+    "deck": "dt",
+    "category": "deep",
+    "categoryLabel": "Deep Talk",
+    "intensity": 4,
+    "action": false,
+    "question": "Was hält dich davon ab, das Leben zu führen, das du willst?"
+  },
+  {
+    "id": "dt-spec-001",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Tauscht die Plätze. Die andere Person stellt die nächste Frage."
+  },
+  {
+    "id": "dt-spec-002",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Joker: Stelle selbst eine Frage. Die ehrlichste, die du dich traust."
+  },
+  {
+    "id": "dt-spec-003",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Sag der anderen Person etwas, das du an ihr bewunderst, ohne sie anzusehen."
+  },
+  {
+    "id": "dt-spec-004",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Schweigerunde: 60 Sekunden. Kein Wort. Nur Blickkontakt."
+  },
+  {
+    "id": "dt-spec-005",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Jeder wählt die nächste Frage für den anderen aus."
+  },
+  {
+    "id": "dt-spec-006",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Gesteht euch etwas Kleines, das euch am anderen nervt. Liebevoll."
+  },
+  {
+    "id": "dt-spec-007",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Beantwortet die nächste Frage beide gleichzeitig. Erst schreiben, dann vergleichen."
+  },
+  {
+    "id": "dt-spec-008",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Sag in einem Satz, was du heute Abend hier wirklich suchst."
+  },
+  {
+    "id": "dt-spec-009",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Beschreibt euch gegenseitig in drei Worten. Ohne Rücksicht."
+  },
+  {
+    "id": "dt-spec-010",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Stellt euch gegenseitig die Frage, die ihr am meisten fürchtet."
+  },
+  {
+    "id": "dt-spec-011",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Sagt euch abwechselnd, was ihr am anderen zuletzt unterschätzt habt."
+  },
+  {
+    "id": "dt-spec-012",
+    "deck": "dt",
+    "category": "spec",
+    "categoryLabel": "Special",
+    "intensity": 2,
+    "action": true,
+    "question": "Einer erzählt fünf Minuten am Stück. Der andere unterbricht nicht."
+  },
+  {
+    "id": "fr-flirt-001",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Schau der anderen Person 30 Sekunden in die Augen. Wer zuerst lächelt, zieht etwas aus."
+  },
+  {
+    "id": "fr-flirt-002",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Flüstere ihr ins Ohr, was du gerade an ihr attraktiv findest."
+  },
+  {
+    "id": "fr-flirt-003",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Beschreibe langsam, was du dir für den Rest des Abends vorstellst."
+  },
+  {
+    "id": "fr-flirt-004",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Nimm ihre Hand und führe sie an eine Stelle, die sie heute noch nicht berührt hat."
+  },
+  {
+    "id": "fr-flirt-005",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Sag ihr, welche Stelle an ihrem Körper du jetzt am liebsten berühren würdest."
+  },
+  {
+    "id": "fr-flirt-006",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Schreib ihr eine Nachricht, die du normalerweise nie abschicken würdest. Zeig sie ihr."
+  },
+  {
+    "id": "fr-flirt-007",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Küss sie genau dort, wo du selbst am liebsten geküsst wirst."
+  },
+  {
+    "id": "fr-flirt-008",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Setz dich auf ihren Schoß. Bleibt so bis zur nächsten Karte."
+  },
+  {
+    "id": "fr-flirt-009",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Erzähl ihr, was du mit ihr tun würdest, wenn ihr jetzt allein wärt."
+  },
+  {
+    "id": "fr-flirt-010",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Leg deine Hand auf ihren Oberschenkel und lass sie dort, während ihr weiterredet."
+  },
+  {
+    "id": "fr-flirt-011",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Sag ihr, wann du sie heute zum ersten Mal begehrt hast."
+  },
+  {
+    "id": "fr-flirt-012",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 3,
+    "action": true,
+    "question": "Halte 60 Sekunden Blickkontakt, während sie dir sagt, was sie will."
+  },
+  {
+    "id": "fr-flirt-013",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Zeig ihr an ihrem Hals, wie du geküsst werden willst."
+  },
+  {
+    "id": "fr-flirt-014",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Beschreibe mit geschlossenen Augen, was du gerade mit ihr tun würdest. Laut."
+  },
+  {
+    "id": "fr-flirt-015",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Führe ihre Hand langsam dorthin, wo du berührt werden möchtest."
+  },
+  {
+    "id": "fr-flirt-016",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Flüstere ihr ins Ohr, was du dir für heute Nacht wünschst. Unzensiert."
+  },
+  {
+    "id": "fr-flirt-017",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Küss sie, aber fang nicht an den Lippen an."
+  },
+  {
+    "id": "fr-flirt-018",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Sag ihr, was du dir von ihrem Mund wünschst."
+  },
+  {
+    "id": "fr-flirt-019",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Gib ihr eine Massage. Sie bestimmt, wo du anfängst und wie fest."
+  },
+  {
+    "id": "fr-flirt-020",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Zeig ihr mit Händen und Körper, nicht mit Worten, was du willst."
+  },
+  {
+    "id": "fr-flirt-021",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Beschreibe Schritt für Schritt, wie du dir die nächste Stunde vorstellst. Sie darf nicht unterbrechen."
+  },
+  {
+    "id": "fr-flirt-022",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Sag ihr, was du magst, und zeig ihr dann, wie sie es tun soll."
+  },
+  {
+    "id": "fr-flirt-023",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Küss sie so lange, bis sie sich von dir löst."
+  },
+  {
+    "id": "fr-flirt-024",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 4,
+    "action": true,
+    "question": "Sag ihr drei Dinge, die du an ihrem Körper nicht mehr aus dem Kopf bekommst."
+  },
+  {
+    "id": "fr-flirt-025",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Zieh ihr etwas aus. Langsam. Kein Wort."
+  },
+  {
+    "id": "fr-flirt-026",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Sag ihr so explizit wie möglich, was du im Bett von ihr willst."
+  },
+  {
+    "id": "fr-flirt-027",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Führe ihre Hände über deinen ganzen Körper. Du bestimmst die Route."
+  },
+  {
+    "id": "fr-flirt-028",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Zeig ihr, wie du am liebsten erregt wirst."
+  },
+  {
+    "id": "fr-flirt-029",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Küss sie 60 Sekunden ohne abzusetzen."
+  },
+  {
+    "id": "fr-flirt-030",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Erzähl ihr deine Fantasie über sie. Alle Details."
+  },
+  {
+    "id": "fr-flirt-031",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Flüstere ihr die expliziteste Version dessen, was du jetzt willst."
+  },
+  {
+    "id": "fr-flirt-032",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Zeig, statt zu sagen, was als Nächstes passieren soll."
+  },
+  {
+    "id": "fr-flirt-033",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Küss sie so, dass sie genau weiß, was danach kommt."
+  },
+  {
+    "id": "fr-flirt-034",
+    "deck": "fr",
+    "category": "flirt",
+    "categoryLabel": "Flirt",
+    "intensity": 5,
+    "action": true,
+    "question": "Leg die Karten weg. Fang an."
+  },
+  {
+    "id": "fr-dare-001",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Ihr habt euch gerade erst kennengelernt. Wer macht den ersten Flirtversuch?"
+  },
+  {
+    "id": "fr-dare-002",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Einer verbindet dem anderen die Augen und berührt sein Gesicht. 60 Sekunden, schweigend."
+  },
+  {
+    "id": "fr-dare-003",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Schreibt beide auf, was ihr euch für heute Nacht wünscht. Tauscht aus, ohne zu kommentieren."
+  },
+  {
+    "id": "fr-dare-004",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Einer führt den anderen mit verbundenen Augen durch den Raum. Der Blinde lässt sich fallen."
+  },
+  {
+    "id": "fr-dare-005",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Tanzt zusammen. Kein Abstand. Wer Abstand hält, zieht etwas aus."
+  },
+  {
+    "id": "fr-dare-006",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Macht ein Foto zusammen. Das sinnlichste, das ihr hinbekommt."
+  },
+  {
+    "id": "fr-dare-007",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Setzt euch so nah, dass ihr euch berührt. Eine Minute Blickkontakt, kein Wort."
+  },
+  {
+    "id": "fr-dare-008",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Schickt euch jetzt die Nachricht, die ihr selbst am liebsten bekommen würdet."
+  },
+  {
+    "id": "fr-dare-009",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Einer macht dem anderen drei Minuten lang Komplimente. Nur über den Körper."
+  },
+  {
+    "id": "fr-dare-010",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 3,
+    "action": true,
+    "question": "Einer sitzt, der andere steht. Zwei Minuten. Ihr entscheidet, was passiert."
+  },
+  {
+    "id": "fr-dare-011",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Einer zieht ein Kleidungsstück aus. Der andere entscheidet welches."
+  },
+  {
+    "id": "fr-dare-012",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Strip-Fragen: Wer eine Frage nicht beantwortet, zieht etwas aus."
+  },
+  {
+    "id": "fr-dare-013",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Rollenspiel: Einer bestimmt, einer gehorcht. Fünf Minuten."
+  },
+  {
+    "id": "fr-dare-014",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Einer erzählt eine Fantasie. Der andere hört zu und reagiert nicht mit Worten."
+  },
+  {
+    "id": "fr-dare-015",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Gebt euch eine Massage. Der Empfänger sagt laut, was er will."
+  },
+  {
+    "id": "fr-dare-016",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Einer sagt genau, wo und wie er berührt werden will. Der andere setzt es um."
+  },
+  {
+    "id": "fr-dare-017",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Küsst euch. Der andere gibt vor: langsam, ungeduldig oder als wäre es das letzte Mal."
+  },
+  {
+    "id": "fr-dare-018",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Einer verbindet dem anderen die Augen. Drei Minuten. Der Sehende entscheidet."
+  },
+  {
+    "id": "fr-dare-019",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Fünf Minuten macht ihr, was der andere sagt. Dann tauscht ihr."
+  },
+  {
+    "id": "fr-dare-020",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 4,
+    "action": true,
+    "question": "Zeigt euch eure empfindlichste Stelle. Dann kümmert euch zwei Minuten darum."
+  },
+  {
+    "id": "fr-dare-021",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Zieht euch gegenseitig aus. Langsam, abwechselnd, kein Wort."
+  },
+  {
+    "id": "fr-dare-022",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Einer hat fünf Minuten die komplette Kontrolle. Dann tauscht ihr."
+  },
+  {
+    "id": "fr-dare-023",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Ja oder Mehr: Einer berührt, der andere sagt nur diese zwei Worte."
+  },
+  {
+    "id": "fr-dare-024",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Stellt euch vor, es ist das erste Mal. Fangt so an."
+  },
+  {
+    "id": "fr-dare-025",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Einer beschreibt explizit, was er für die nächste Stunde will. Der andere plant."
+  },
+  {
+    "id": "fr-dare-026",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Schreibt auf, was ihr nie ausprobiert habt und wolltet. Tauscht aus. Entscheidet."
+  },
+  {
+    "id": "fr-dare-027",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Rollenspiel: Fremde in einem Hotel. Es klopft. Ihr entscheidet den Rest."
+  },
+  {
+    "id": "fr-dare-028",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Einer trägt eine Augenbinde. Der andere tut, was er selbst am liebsten mag."
+  },
+  {
+    "id": "fr-dare-029",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Ihr habt zehn Minuten, bis jemand heimkommt. Handelt entsprechend."
+  },
+  {
+    "id": "fr-dare-030",
+    "deck": "fr",
+    "category": "dare",
+    "categoryLabel": "Dare",
+    "intensity": 5,
+    "action": true,
+    "question": "Legt die Karten weg. Ihr wisst, was ihr wollt."
+  },
+  {
+    "id": "fr-conf-001",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Was war der Moment heute, in dem du die andere Person am stärksten begehrt hast?"
+  },
+  {
+    "id": "fr-conf-002",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Ich habe nie zugegeben, wie sehr mich ihr Mund ablenkt."
+  },
+  {
+    "id": "fr-conf-003",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Berührung von ihr bringt dich sofort auf andere Gedanken?"
+  },
+  {
+    "id": "fr-conf-004",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Ich rücke manchmal absichtlich näher, nur um zu sehen, ob sie es merkt."
+  },
+  {
+    "id": "fr-conf-005",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Welche Stelle an ihr fasziniert dich, die du noch nie berührt hast?"
+  },
+  {
+    "id": "fr-conf-006",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Was geht dir wirklich durch den Kopf, wenn du sie küsst?"
+  },
+  {
+    "id": "fr-conf-007",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Wie oft hast du dir vorgestellt, was unter ihren Klamotten ist?"
+  },
+  {
+    "id": "fr-conf-008",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Was war dein letzter Gedanke an sie, bevor du eingeschlafen bist?"
+  },
+  {
+    "id": "fr-conf-009",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Was an ihr lenkt dich so ab, dass du den Faden verlierst?"
+  },
+  {
+    "id": "fr-conf-010",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 3,
+    "action": false,
+    "question": "Wann hast du sie zuletzt so angeschaut, dass dein Puls hochging?"
+  },
+  {
+    "id": "fr-conf-011",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Was willst du im Bett von ihr, das du nie laut gesagt hast?"
+  },
+  {
+    "id": "fr-conf-012",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Welche Fantasie hattest du über sie? Heute sagst du sie."
+  },
+  {
+    "id": "fr-conf-013",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Was ist die sinnlichste Erinnerung, die du an sie hast? Mit allem."
+  },
+  {
+    "id": "fr-conf-014",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Wie oft denkst du an Sex mit ihr und in welchen Situationen?"
+  },
+  {
+    "id": "fr-conf-015",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Was willst du von ihr im Bett und hast nie gefragt?"
+  },
+  {
+    "id": "fr-conf-016",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Was würdest du tun, wenn ihr jetzt allein wärt und nichts euch bremst?"
+  },
+  {
+    "id": "fr-conf-017",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Welcher Körperteil von ihr törnt dich am meisten an und warum genau der?"
+  },
+  {
+    "id": "fr-conf-018",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Welchen sexuellen Wunsch hast du, bei dem du unsicher warst, ihn je auszusprechen?"
+  },
+  {
+    "id": "fr-conf-019",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Was wärst du bereit auszuprobieren, das ihr noch nicht hattet?"
+  },
+  {
+    "id": "fr-conf-020",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 4,
+    "action": false,
+    "question": "Wie fühlt es sich an, wenn sie dich berührt? Beschreib es genau."
+  },
+  {
+    "id": "fr-conf-021",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Gesteh deine expliziteste Fantasie über sie. Kein Detail auslassen."
+  },
+  {
+    "id": "fr-conf-022",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Was wünschst du dir, dass sie mit dir anstellt? Ohne Filter."
+  },
+  {
+    "id": "fr-conf-023",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Welche sexuelle Erfahrung hattest du nie und willst sie heute Nacht?"
+  },
+  {
+    "id": "fr-conf-024",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Was bringt dich am schnellsten in Stimmung und hat sie das schon getan?"
+  },
+  {
+    "id": "fr-conf-025",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Welches Szenario erregt dich insgeheim am meisten?"
+  },
+  {
+    "id": "fr-conf-026",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Was wärst du bereit zu tun oder tun zu lassen, wenn sie es sich wünscht?"
+  },
+  {
+    "id": "fr-conf-027",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Was ist die ungefilterte Version dessen, was du gerade von ihr willst?"
+  },
+  {
+    "id": "fr-conf-028",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Was stellst du dir vor, wenn du sie ansiehst? Das Expliziteste."
+  },
+  {
+    "id": "fr-conf-029",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Sag laut, was du willst. Dann mach es."
+  },
+  {
+    "id": "fr-conf-030",
+    "deck": "fr",
+    "category": "conf",
+    "categoryLabel": "Geständnis",
+    "intensity": 5,
+    "action": false,
+    "question": "Was ist deine Grenze und wie nah warst du ihr schon?"
+  }
+]
