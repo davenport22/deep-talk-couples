@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Talk Deeper</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0A0A;
+  --bg-2:#131010;
+  --surface:#191514;
+  --surface-2:#211B19;
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.14);
+  --ink:#F2ECE4;
+  --ink-2:#A99C93;
+  --ink-3:#6E635C;
+
+  --c1:#7FA98C;
+  --c2:#C2A15E;
+  --c3:#C08264;
+  --c4:#9B6FA8;
+  --c5:#CE5546;
+
+  --pt:#C08264;
+  --dt:#7295AE;
+  --fr:#CE5546;
+
+  --r:22px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+
+html,body{height:100%}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  overflow-x:hidden;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  min-height:100dvh;
+}
+
+/* ambient */
+.amb{position:fixed;inset:0;pointer-events:none;z-index:0;transition:opacity .8s}
+.amb::before{
+  content:'';position:absolute;width:700px;height:700px;top:-280px;left:50%;
+  transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(192,130,100,.10) 0%,transparent 62%);
+}
+.amb::after{
+  content:'';position:absolute;width:560px;height:460px;bottom:-160px;right:-160px;
+  background:radial-gradient(circle,rgba(114,149,174,.08) 0%,transparent 62%);
+}
+.amb.fire::before{background:radial-gradient(circle,rgba(206,85,70,.16) 0%,transparent 62%)}
+.amb.fire::after{background:radial-gradient(circle,rgba(206,85,70,.10) 0%,transparent 62%)}
+
+.app{
+  position:relative;z-index:1;
+  width:100%;max-width:520px;
+  padding:26px 20px 40px;
+  display:flex;flex-direction:column;align-items:center;
+  min-height:100dvh;
+}
+
+/* ─────────── screens ─────────── */
+.screen{display:none;width:100%;flex-direction:column;align-items:center;flex:1}
+.screen.on{display:flex;animation:in .5s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ─────────── type ─────────── */
+.eyebrow{
+  font-size:.6rem;font-weight:300;letter-spacing:.34em;
+  text-transform:uppercase;color:var(--ink-3);
+}
+h1{
+  font-family:'Fraunces',serif;font-weight:300;
+  font-size:clamp(2.1rem,7vw,2.9rem);letter-spacing:.02em;line-height:1;
+  margin-top:9px;
+}
+h1 em{font-style:italic;color:var(--pt);transition:color .5s}
+h2{
+  font-family:'Fraunces',serif;font-weight:300;font-size:1.35rem;
+  letter-spacing:.01em;
+}
+.sub{
+  font-size:.78rem;font-weight:300;color:var(--ink-2);
+  line-height:1.6;text-align:center;max-width:330px;
+}
+
+/* ─────────── home ─────────── */
+.home-head{text-align:center;margin-bottom:34px}
+.home-head .sub{margin-top:12px}
+
+.modes{display:flex;flex-direction:column;gap:12px;width:100%;max-width:340px}
+
+.mode{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  padding:20px 22px;
+  text-align:left;
+  cursor:pointer;
+  transition:.25s;
+  font-family:inherit;color:inherit;
+  position:relative;overflow:hidden;
+}
+.mode::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--pt),transparent);
+  opacity:0;transition:.25s;
+}
+.mode:hover{background:var(--surface-2);border-color:var(--line-2);transform:translateY(-2px)}
+.mode:hover::before{opacity:1}
+.mode-t{
+  font-family:'Fraunces',serif;font-size:1.12rem;font-weight:400;
+  display:flex;align-items:center;gap:9px;
+}
+.mode-d{font-size:.74rem;color:var(--ink-2);margin-top:7px;line-height:1.55;font-weight:300}
+
+.home-foot{
+  margin-top:auto;padding-top:30px;
+  font-size:.62rem;color:var(--ink-3);letter-spacing:.14em;
+  text-align:center;font-weight:200;
+}
+
+/* ─────────── setup ─────────── */
+.setup{width:100%;max-width:360px;display:flex;flex-direction:column;gap:26px}
+
+.field-l{
+  font-size:.6rem;font-weight:300;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:11px;
+  display:flex;justify-content:space-between;align-items:baseline;
+}
+.field-l span{color:var(--ink-2);letter-spacing:.06em;text-transform:none;font-size:.7rem}
+
+.opts{display:flex;gap:7px;flex-wrap:wrap}
+
+.opt{
+  flex:1;min-width:72px;
+  padding:11px 8px;border-radius:13px;
+  border:1px solid var(--line);background:transparent;
+  color:var(--ink-2);font-family:inherit;
+  font-size:.68rem;font-weight:300;letter-spacing:.08em;
+  cursor:pointer;transition:.2s;text-align:center;
+}
+.opt:hover{border-color:var(--line-2);color:var(--ink)}
+.opt.sel{background:var(--surface-2);border-color:var(--ink-2);color:var(--ink)}
+
+/* intensity */
+.int-opt.sel[data-v="1"]{border-color:var(--c1);color:var(--c1);background:rgba(127,169,140,.1)}
+.int-opt.sel[data-v="2"]{border-color:var(--c2);color:var(--c2);background:rgba(194,161,94,.1)}
+.int-opt.sel[data-v="3"]{border-color:var(--c3);color:var(--c3);background:rgba(192,130,100,.1)}
+.int-opt.sel[data-v="4"]{border-color:var(--c4);color:var(--c4);background:rgba(155,111,168,.1)}
+.int-opt.sel[data-v="5"]{border-color:var(--c5);color:var(--c5);background:rgba(206,85,70,.12)}
+
+.int-desc{
+  font-size:.7rem;color:var(--ink-2);margin-top:11px;
+  line-height:1.55;font-weight:300;min-height:34px;
+}
+
+/* deck checks */
+.dchecks{display:flex;flex-direction:column;gap:8px}
+.dcheck{
+  display:flex;align-items:center;gap:12px;
+  padding:13px 15px;border-radius:14px;
+  border:1px solid var(--line);background:transparent;
+  cursor:pointer;transition:.2s;font-family:inherit;
+  color:var(--ink-2);text-align:left;width:100%;
+}
+.dcheck:hover{border-color:var(--line-2)}
+.dcheck.on{background:var(--surface);border-color:var(--line-2);color:var(--ink)}
+.dbox{
+  width:16px;height:16px;border-radius:5px;
+  border:1.5px solid var(--ink-3);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  transition:.2s;font-size:.6rem;color:var(--bg);
+}
+.dcheck.on .dbox{background:var(--ink);border-color:var(--ink)}
+.dcheck.on .dbox::after{content:'✓'}
+.dname{font-size:.8rem;font-weight:400}
+.dcount{margin-left:auto;font-size:.64rem;color:var(--ink-3);font-weight:300}
+
+/* names */
+.names{display:flex;gap:9px}
+.names input{
+  flex:1;min-width:0;
+  padding:12px 14px;border-radius:13px;
+  background:var(--surface);border:1px solid var(--line);
+  color:var(--ink);font-family:inherit;font-size:.8rem;font-weight:300;
+  outline:none;transition:.2s;
+}
+.names input:focus{border-color:var(--ink-3)}
+.names input::placeholder{color:var(--ink-3)}
+
+/* ─────────── buttons ─────────── */
+.btn{
+  padding:14px 26px;border-radius:100px;border:none;
+  font-family:inherit;font-size:.7rem;font-weight:400;
+  letter-spacing:.18em;text-transform:uppercase;
+  cursor:pointer;transition:.22s;
+}
+.btn-p{background:var(--ink);color:var(--bg);box-shadow:0 6px 22px rgba(0,0,0,.4)}
+.btn-p:hover{background:#fff;transform:translateY(-2px)}
+.btn-p:disabled{opacity:.3;cursor:default;transform:none}
+.btn-s{background:var(--surface);color:var(--ink-2);border:1px solid var(--line)}
+.btn-s:hover{color:var(--ink);border-color:var(--line-2)}
+.btn-g{background:transparent;color:var(--ink-3);padding:10px 18px}
+.btn-g:hover{color:var(--ink-2)}
+
+.btn-row{display:flex;gap:9px;align-items:center;justify-content:center}
+
+/* ─────────── topbar ─────────── */
+.topbar{
+  width:100%;display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:18px;
+}
+.tb-left{display:flex;align-items:center;gap:10px}
+.tb-back{
+  width:32px;height:32px;border-radius:50%;
+  background:var(--surface);border:1px solid var(--line);
+  color:var(--ink-2);cursor:pointer;font-size:.9rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:.2s;font-family:inherit;
+}
+.tb-back:hover{color:var(--ink);border-color:var(--line-2)}
+.tb-mode{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-3);font-weight:300}
+.tb-count{font-size:.66rem;color:var(--ink-2);font-weight:300;letter-spacing:.08em}
+
+/* ─────────── turn ─────────── */
+.turn{
+  display:none;align-items:center;gap:10px;margin-bottom:16px;
+  padding:7px 16px;border-radius:100px;
+  background:var(--surface);border:1px solid var(--line);
+}
+.turn.on{display:flex}
+.turn-dot{width:6px;height:6px;border-radius:50%;background:var(--pt);transition:background .4s}
+.turn-name{font-size:.68rem;font-weight:400;letter-spacing:.1em}
+.turn-lbl{font-size:.6rem;color:var(--ink-3);letter-spacing:.14em;text-transform:uppercase;font-weight:300}
+
+/* ─────────── arc ─────────── */
+.arc{width:100%;max-width:340px;margin-bottom:20px;display:none}
+.arc.on{display:block}
+.arc-bars{display:flex;gap:2px;height:22px;align-items:flex-end}
+.arc-b{
+  flex:1;border-radius:2px 2px 0 0;
+  background:var(--line);transition:.4s;
+  min-height:3px;
+}
+.arc-b.done{opacity:.35}
+.arc-b.now{box-shadow:0 0 10px currentColor}
+.arc-lbl{
+  display:flex;justify-content:space-between;
+  font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:8px;font-weight:300;
+}
+
+/* ─────────── card ─────────── */
+.stage{
+  position:relative;width:100%;max-width:360px;
+  height:268px;margin-bottom:22px;
+  perspective:1400px;
+}
+
+.shadow-c{position:absolute;left:50%;border-radius:var(--r);background:var(--surface);border:1px solid var(--line)}
+.sc2{width:88%;height:82%;top:18px;transform:translateX(-50%) rotate(3.2deg);opacity:.4}
+.sc1{width:94%;height:88%;top:9px;transform:translateX(-50%) rotate(-1.6deg);opacity:.65}
+
+.card3d{
+  position:absolute;inset:0;
+  transform-style:preserve-3d;
+  transition:transform .6s cubic-bezier(.4,0,.2,1);
+  cursor:pointer;
+}
+.card3d.flipped{transform:rotateY(180deg)}
+
+.face{
+  position:absolute;inset:0;
+  backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  border-radius:var(--r);
+  border:1px solid var(--line);
+  background:var(--surface-2);
+  box-shadow:0 10px 40px rgba(0,0,0,.5);
+  overflow:hidden;
+}
+
+/* back */
+.face-b{
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:14px;
+  background:linear-gradient(160deg,#221C1A 0%,#171312 100%);
+}
+.fb-mark{
+  width:52px;height:52px;border-radius:50%;
+  border:1px solid var(--line-2);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-size:1.1rem;color:var(--ink-2);
+}
+.fb-t{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-3);font-weight:300}
+
+/* front */
+.face-f{
+  transform:rotateY(180deg);
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:24px 26px;
+}
+.face-f::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--acc,var(--pt)),transparent);
+}
+
+.c-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.c-cat{
+  font-size:.56rem;font-weight:400;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--acc,var(--pt));
+}
+.c-int{display:flex;gap:3px;margin-left:2px}
+.c-int i{
+  width:4px;height:4px;border-radius:50%;
+  background:var(--acc,var(--pt));opacity:.22;
+}
+.c-int i.on{opacity:1}
+.c-deck{
+  margin-left:auto;font-size:.5rem;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--ink-3);font-weight:300;
+}
+
+.c-body{
+  flex:1;display:flex;align-items:center;
+  padding:14px 0 10px;
+}
+.c-q{
+  font-family:'Fraunces',serif;font-weight:300;
+  font-size:clamp(1rem,3.2vw,1.22rem);
+  line-height:1.58;color:var(--ink);
+}
+.c-q.act{font-style:italic}
+
+.c-bot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.c-n{font-size:.56rem;letter-spacing:.16em;color:var(--ink-3);font-weight:300}
+.c-acts{display:flex;gap:6px}
+.ic{
+  width:28px;height:28px;border-radius:50%;
+  background:transparent;border:1px solid var(--line);
+  color:var(--ink-3);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:.2s;font-size:.72rem;font-family:inherit;
+}
+.ic:hover{border-color:var(--line-2);color:var(--ink-2)}
+.ic.fav{color:var(--c2);border-color:var(--c2)}
+
+.card3d.go-l{animation:goL .34s ease forwards}
+.card3d.go-r{animation:goR .34s ease forwards}
+@keyframes goL{to{transform:translateX(-130%) rotate(-13deg);opacity:0}}
+@keyframes goR{to{transform:translateX(130%) rotate(13deg);opacity:0}}
+
+/* ─────────── controls ─────────── */
+.ctrls{display:flex;gap:9px;align-items:center;margin-bottom:20px}
+
+.hint{
+  font-size:.58rem;color:var(--ink-3);letter-spacing:.14em;
+  font-weight:200;text-align:center;
+}
+
+/* ─────────── progress ─────────── */
+.prog{width:100%;max-width:340px}
+.prog-m{
+  display:flex;justify-content:space-between;
+  font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:8px;font-weight:300;
+}
+.prog-t{height:1px;background:rgba(255,255,255,.08);position:relative}
+.prog-f{height:1px;background:var(--pt);transition:width .4s,background .4s;position:relative}
+.prog-f::after{
+  content:'';position:absolute;right:-1px;top:-2px;
+  width:5px;height:5px;border-radius:50%;background:inherit;
+}
+
+/* ─────────── end ─────────── */
+.end{width:100%;max-width:360px;display:flex;flex-direction:column;align-items:center;gap:0}
+.end-mark{
+  width:60px;height:60px;border-radius:50%;
+  border:1px solid var(--line-2);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-size:1.3rem;color:var(--ink-2);
+  margin-bottom:20px;
+}
+.end h2{margin-bottom:10px}
+.end .sub{margin-bottom:26px}
+
+.end-stats{
+  display:flex;width:100%;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:18px 0;margin-bottom:24px;
+}
+.es{flex:1;text-align:center}
+.es-n{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:300;line-height:1}
+.es-l{font-size:.54rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-top:6px;font-weight:300}
+.es-sep{width:1px;background:var(--line)}
+
+.favs{width:100%;margin-bottom:26px}
+.favs-h{
+  font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:12px;font-weight:300;
+}
+.fav-i{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;padding:14px 16px;margin-bottom:8px;
+}
+.fav-c{font-size:.54rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px;font-weight:400}
+.fav-q{font-family:'Fraunces',serif;font-size:.84rem;font-weight:300;line-height:1.5;color:var(--ink-2)}
+
+@media(max-width:400px){
+  .stage{height:250px}
+  .opt{min-width:60px;font-size:.64rem;padding:10px 5px}
+}
+</style>
+</head>
+<body>
+
+<div class="amb" id="amb"></div>
+
+<div class="app">
+
+<!-- ══════════ HOME ══════════ -->
+<div class="screen on" id="scHome">
+  <div class="home-head">
+    <div class="eyebrow">368 Karten · 3 Decks</div>
+    <h1>Talk <em id="hw">Deeper</em></h1>
+    <p class="sub">Ein Gesprächsspiel für zwei. Von leichten Fragen bis dahin, wo es unbequem wird.</p>
+  </div>
+
+  <div class="modes">
+    <button class="mode" onclick="goSetup('session')">
+      <div class="mode-t">Geführte Session</div>
+      <div class="mode-d">Ein Abend mit Bogen. Startet leicht, wird tiefer, endet dort wo du die Grenze setzt.</div>
+    </button>
+    <button class="mode" onclick="goSetup('free')">
+      <div class="mode-t">Freies Spiel</div>
+      <div class="mode-d">Alle Karten gemischt. Du wählst Deck und Kategorie, das Spiel zieht zufällig.</div>
+    </button>
+  </div>
+
+  <div class="home-foot">Alles bleibt auf diesem Gerät</div>
+</div>
+
+<!-- ══════════ SETUP ══════════ -->
+<div class="screen" id="scSetup">
+  <div class="topbar">
+    <div class="tb-left">
+      <button class="tb-back" onclick="show('scHome')">←</button>
+      <span class="tb-mode" id="setupMode">Session</span>
+    </div>
+  </div>
+
+  <div class="setup">
+
+    <div id="fLen">
+      <div class="field-l">Länge <span id="lenV">30 Karten</span></div>
+      <div class="opts" id="lenOpts">
+        <button class="opt" data-v="15" onclick="pickLen(15,this)">Kurz</button>
+        <button class="opt sel" data-v="30" onclick="pickLen(30,this)">Mittel</button>
+        <button class="opt" data-v="50" onclick="pickLen(50,this)">Lang</button>
+        <button class="opt" data-v="999" onclick="pickLen(999,this)">Offen</button>
+      </div>
+    </div>
+
+    <div>
+      <div class="field-l">Maximale Intensität <span id="intV">3</span></div>
+      <div class="opts" id="intOpts">
+        <button class="opt int-opt" data-v="1" onclick="pickInt(1,this)">1</button>
+        <button class="opt int-opt" data-v="2" onclick="pickInt(2,this)">2</button>
+        <button class="opt int-opt sel" data-v="3" onclick="pickInt(3,this)">3</button>
+        <button class="opt int-opt" data-v="4" onclick="pickInt(4,this)">4</button>
+        <button class="opt int-opt" data-v="5" onclick="pickInt(5,this)">5</button>
+      </div>
+      <div class="int-desc" id="intDesc"></div>
+    </div>
+
+    <div>
+      <div class="field-l">Decks</div>
+      <div class="dchecks">
+        <button class="dcheck on" data-d="pt" onclick="tglDeck('pt',this)">
+          <span class="dbox"></span><span class="dname">Pillow Talk</span><span class="dcount" id="ctPt"></span>
+        </button>
+        <button class="dcheck on" data-d="dt" onclick="tglDeck('dt',this)">
+          <span class="dbox"></span><span class="dname">Deep Talk</span><span class="dcount" id="ctDt"></span>
+        </button>
+        <button class="dcheck" data-d="fr" onclick="tglDeck('fr',this)">
+          <span class="dbox"></span><span class="dname">Feuer</span><span class="dcount" id="ctFr"></span>
+        </button>
+      </div>
+    </div>
+
+    <div>
+      <div class="field-l">Namen <span>optional</span></div>
+      <div class="names">
+        <input id="p1" placeholder="Spieler 1" maxlength="14">
+        <input id="p2" placeholder="Spieler 2" maxlength="14">
+      </div>
+    </div>
+
+    <div class="btn-row" style="margin-top:4px">
+      <button class="btn btn-p" id="startBtn" onclick="startGame()">Starten</button>
+    </div>
+    <div class="hint" id="poolHint"></div>
+
+  </div>
+</div>
+
+<!-- ══════════ GAME ══════════ -->
+<div class="screen" id="scGame">
+
+  <div class="topbar">
+    <div class="tb-left">
+      <button class="tb-back" onclick="quitGame()">←</button>
+      <span class="tb-mode" id="gMode">Session</span>
+    </div>
+    <span class="tb-count" id="gCount">1 / 30</span>
+  </div>
+
+  <div class="turn" id="turnBox">
+    <span class="turn-dot" id="turnDot"></span>
+    <span class="turn-lbl">Dran</span>
+    <span class="turn-name" id="turnName">Spieler 1</span>
+  </div>
+
+  <div class="arc" id="arcBox">
+    <div class="arc-bars" id="arcBars"></div>
+    <div class="arc-lbl"><span>Ankommen</span><span>Tiefe</span><span>Höhepunkt</span></div>
+  </div>
+
+  <div class="stage">
+    <div class="shadow-c sc2"></div>
+    <div class="shadow-c sc1"></div>
+    <div class="card3d" id="card" onclick="flipCard()">
+      <div class="face face-b">
+        <div class="fb-mark">✦</div>
+        <div class="fb-t">Antippen</div>
+      </div>
+      <div class="face face-f" id="faceF">
+        <div class="c-top">
+          <span class="c-cat" id="cCat">Über dich</span>
+          <span class="c-int" id="cInt"></span>
+          <span class="c-deck" id="cDeck">Pillow Talk</span>
+        </div>
+        <div class="c-body"><p class="c-q" id="cQ"></p></div>
+        <div class="c-bot">
+          <span class="c-n" id="cN"></span>
+          <span class="c-acts">
+            <button class="ic" id="favBtn" onclick="event.stopPropagation();tglFav()" title="Merken">☆</button>
+            <button class="ic" onclick="event.stopPropagation();skipCard()" title="Überspringen">↷</button>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ctrls">
+    <button class="btn btn-s" onclick="prevCard()">← Zurück</button>
+    <button class="btn btn-p" id="nextBtn" onclick="nextCard()">Weiter</button>
+  </div>
+
+  <div class="hint" id="gHint">Karte antippen zum Aufdecken</div>
+
+  <div class="prog" style="margin-top:auto;padding-top:22px">
+    <div class="prog-m"><span>Fortschritt</span><span id="pTxt">0 %</span></div>
+    <div class="prog-t"><div class="prog-f" id="pFill" style="width:0%"></div></div>
+  </div>
+
+</div>
+
+<!-- ══════════ END ══════════ -->
+<div class="screen" id="scEnd">
+  <div class="end">
+    <div class="end-mark">✦</div>
+    <h2 id="endT">Session beendet</h2>
+    <p class="sub" id="endS">Was ihr jetzt macht, steht auf keiner Karte.</p>
+
+    <div class="end-stats">
+      <div class="es"><div class="es-n" id="eA">0</div><div class="es-l">Karten</div></div>
+      <div class="es-sep"></div>
+      <div class="es"><div class="es-n" id="eB">0</div><div class="es-l">Gemerkt</div></div>
+      <div class="es-sep"></div>
+      <div class="es"><div class="es-n" id="eC">0</div><div class="es-l">Übersprungen</div></div>
+    </div>
+
+    <div class="favs" id="favBox"></div>
+
+    <div class="btn-row">
+      <button class="btn btn-s" onclick="show('scHome')">Startseite</button>
+      <button class="btn btn-p" onclick="restart()">Nochmal</button>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+/* ══════════════════════════════════════════
+   CONTENT
+   int: 1 leicht · 2 offen · 3 persönlich · 4 verletzlich · 5 kompromisslos
+   ══════════════════════════════════════════ */
+
+const D = (deck,cat,catL,acc,int,q,act) => ({deck,cat,catL,acc,int,q,act:!!act});
+
+/* ───── PILLOW TALK ───── */
+const PT = [
+  // Über dich · int 2
+  ...[
+    'Was bist du heimlich richtig stolz auf, obwohl du kaum darüber redest?',
+    'Welche Version von dir bist du gerade dabei zu werden?',
+    'Wann fühlst du dich am meisten wie du selbst?',
+    'Welche Überzeugung hast du heute, die du vor fünf Jahren nicht hattest?',
+    'Was willst du seit Langem tun und redest dir ein, noch nicht bereit zu sein?',
+    'Welche Angst würdest du im nächsten Jahr am liebsten loswerden?',
+    'Was würde dein jüngeres Ich an dir heute beneiden?',
+    'Was wünschst du dir, dass andere über dich verstehen, ohne dass du es erklären musst?',
+    'Wie sieht ein wirklich erfüllter Tag für dich aus?',
+    'Welche kleine Gewohnheit sagt viel darüber aus, wer du bist?',
+    'Gibt es eine Version deines Lebens, die du aufgegeben hast? Vermisst du sie?',
+    'Wann hast du dich zuletzt selbst überrascht?',
+    'Was ist deine am meisten unterschätzte Eigenschaft?',
+    'Was für ein alter Mensch willst du werden?',
+    'Welchen Traum trägst du seit Jahren still mit dir?',
+    'Wie willst du von den Menschen erinnert werden, die dir am nächsten stehen?',
+    'In welchem Bereich bist du dir selbst gegenüber am härtesten?',
+    'Was hast du an dir verändert, weil jemand anderes es sich gewünscht hat?',
+    'Welche Entscheidung von dir würden die meisten Menschen nicht verstehen?',
+    'Was tust du, wenn niemand von dir etwas erwartet?',
+    'Welcher Teil deines Alltags fühlt sich fremd an?',
+    'Was hältst du am Laufen, obwohl es dich auslaugt?',
+    'Wann warst du zuletzt richtig stolz auf dich, ohne es jemandem zu erzählen?',
+    'Welche Eigenschaft an dir hast du von jemandem übernommen, den du bewunderst?'
+  ].map(q=>D('pt','about','Über dich','var(--c3)',2,q)),
+
+  // Vergangene Momente · int 3
+  ...[
+    'Welcher Moment in deinem Leben hat alles verändert, über den du kaum sprichst?',
+    'Erzähl von einem Moment, in dem du vollkommen glücklich warst.',
+    'Was war die schwerste Entscheidung deines Lebens? Würdest du sie wieder so treffen?',
+    'Wer war der einflussreichste Mensch in deinem Leben vor deinem 18. Geburtstag?',
+    'Welches Kapitel deines Lebens würdest du nochmal lesen?',
+    'Gibt es etwas, das du bereust, jemandem nicht gesagt zu haben?',
+    'Wann hast du dich am verlorensten gefühlt und wie hast du zurückgefunden?',
+    'Welcher Ort hat eine dauerhafte Spur in dir hinterlassen?',
+    'Erzähl von einer Freundschaft, die geprägt hat, wer du bist.',
+    'Was war das Mutigste, das du je getan hast?',
+    'Welchen Wendepunkt hast du erst viel später als solchen erkannt?',
+    'Wann hast du zuletzt geweint und warum?',
+    'Gibt es einen Fehler, der sich später als richtige Entscheidung herausgestellt hat?',
+    'Welchen Moment würdest du nochmal erleben, nicht um ihn zu ändern, nur um ihn zu fühlen?',
+    'Welche Phase deines Lebens würdest du nie wieder durchmachen wollen?',
+    'Welche Erfahrung hat dich am meisten wachsen lassen, auch wenn sie wehgetan hat?',
+    'Wann hast du gedacht: Das ist es, dafür lebe ich?',
+    'Welchen Menschen aus deiner Vergangenheit würdest du gerne einmal wiedersehen?',
+    'Was hast du zu spät verstanden?',
+    'Welchen Abschied hast du nie richtig zu Ende gebracht?',
+    'Was war der Moment, in dem du zum ersten Mal erwachsen sein musstest?',
+    'Wovon hast du dich verabschiedet, ohne es zu merken?'
+  ].map(q=>D('pt','past','Vergangene Momente','var(--c3)',3,q)),
+
+  // Beziehung · int 3
+  ...[
+    'Was war der Moment, in dem du gemerkt hast, dass das hier echt ist?',
+    'Was tue ich, das dich am meisten geliebt fühlen lässt?',
+    'Gibt es etwas über dein Empfinden in unserer Beziehung, das du nie ausgesprochen hast?',
+    'Was bedeutet Zuhause für dich und wie viel davon bin ich?',
+    'Was würdest du dir wünschen, dass wir öfter zusammen tun?',
+    'Wofür bist du in unserer Beziehung gerade am dankbarsten?',
+    'Was wolltest du mir schon länger sagen und wusstest nicht wie?',
+    'Wie haben wir uns gegenseitig verändert?',
+    'In welchen Momenten fühlst du dich mir am nächsten?',
+    'Welchen Traum für unsere Zukunft habe ich noch nie von dir gehört?',
+    'Was ist unsere größte Stärke als Paar?',
+    'Gibt es etwas, das du von mir brauchst und nicht bekommst?',
+    'Was kann ich gerade konkret tun, um dich zu unterstützen?',
+    'Wie gehen wir mit Konflikten um und was würdest du ändern?',
+    'Was bewunderst du an mir, das du nie laut gesagt hast?',
+    'Was ist deine liebste Erinnerung an uns?',
+    'Wie hat sich dein Bild von Liebe durch uns verändert?',
+    'Wovor hast du in unserer Beziehung Angst?',
+    'Was würdest du an uns ändern, wenn es keine Konsequenzen hätte?',
+    'Wann hast du dich zuletzt von mir übersehen gefühlt?',
+    'Welches Ritual würdest du gerne bei uns einführen?',
+    'Was hältst du zurück, weil du denkst, es wäre zu viel?'
+  ].map(q=>D('pt','rel','Beziehung','var(--dt)',3,q)),
+
+  // Pillow Talk · int 4
+  ...[
+    'Woran denkst du, wenn du nicht schlafen kannst?',
+    'Erzähl von einer Fantasie, die du noch mit niemandem geteilt hast.',
+    'Was bedeutet Intimität für dich jenseits des Körperlichen?',
+    'Was lässt dich dich vollkommen sicher fühlen?',
+    'Welches Geheimnis könntest du heute Nacht eigentlich loslassen?',
+    'Wann fühlst du dich am verletzlichsten und ist das beängstigend oder befreiend?',
+    'Was würdest du im Dunkeln sagen, was du tagsüber nicht aussprichst?',
+    'Was lässt dich dich wirklich gesehen fühlen?',
+    'Gibt es eine Version von dir, die nur nachts zum Vorschein kommt?',
+    'Welche Sehnsucht trägst du, die du dir selbst selten eingestehst?',
+    'Was würdest du tun, wenn niemand urteilt?',
+    'Was wünschst du dir, dass dich jemand öfter fragt?',
+    'Woran merkst du, dass du jemandem wirklich vertraust?',
+    'Was ist das Ehrlichste, das du gerade über dich sagen könntest?',
+    'Was soll dir jemand zuflüstern, wenn du einen schweren Abend hast?',
+    'Welchen Teil von dir hast du mir noch nicht wirklich gezeigt?',
+    'Gibt es etwas, das du mich fragen wolltest und dich nicht getraut hast?',
+    'Was brauchst du mehr davon: Geborgenheit, Abenteuer, Ehrlichkeit oder Stille?',
+    'Was macht dich einsam, auch wenn jemand neben dir liegt?',
+    'Wovon träumst du, wenn du dir alles erlauben dürftest?'
+  ].map(q=>D('pt','pillow','Pillow Talk','var(--c4)',4,q)),
+
+  // Spontan · int 1
+  ...[
+    'Wenn du morgen aufwachst und eine Sache ist anders, was wäre das?',
+    'Was ist das Interessanteste an dir, das ein Fremder nie vermuten würde?',
+    'Mit welchen drei Menschen aus der Geschichte würdest du essen gehen?',
+    'Was würdest du mit einer komplett freien Woche anfangen?',
+    'Welchen Song könntest du einen ganzen Tag auf Repeat hören?',
+    'In welcher Stadt würdest du für immer leben, wenn du müsstest?',
+    'Was ist das Lächerlichste, das du je geglaubt hast?',
+    'Welcher Film oder welches Buch hat verändert, wie du die Welt siehst?',
+    'Wie würde deine Autobiografie heißen?',
+    'Was würdest du tun, wenn Geld keine Rolle spielt?',
+    'Was steht ganz oben auf deiner Bucket List?',
+    'Was gilt als normal, das du wirklich nicht verstehst?',
+    'Worüber würdest du morgen einen Kurs geben können?',
+    'Was ist das seltsamste Kompliment, das du je bekommen hast?',
+    'Was ist deine kontroverseste Meinung über Essen?',
+    'Welche Superkraft hättest du gerne und warum genau die?',
+    'Welches Tier wärst du und warum passt das?',
+    'Was würdest du aus der Geschichte streichen, wenn du könntest?',
+    'Welche App auf deinem Handy verrät am meisten über dich?',
+    'Was war der beste spontane Trip deines Lebens?',
+    'Was ist dein absurdester Aberglaube?',
+    'Welches Talent hast du, das kaum jemand kennt?',
+    'Was war deine peinlichste Teenagerphase?',
+    'Wovon hast du zu viel und wovon zu wenig in deinem Leben?'
+  ].map(q=>D('pt','rnd','Spontan','var(--c1)',1,q)),
+];
+
+/* ───── DEEP TALK ───── */
+const DT = [
+  // Nice to Know · int 1
+  ...[
+    'Was war die lustigste Situation, in der du je gelandet bist?',
+    'Welche Kindheitserinnerung bringt dich immer noch zum Lachen?',
+    'Welches Gericht nimmst du mit auf die einsame Insel?',
+    'Was war das Wildeste, das du spontan getan hast?',
+    'Welche Musik hörst du, wenn niemand zuschaut?',
+    'Was ist dein seltsamster Traum gewesen?',
+    'Wenn du eine neue Identität wählen müsstest: Name und Beruf?',
+    'Welche Fähigkeit wolltest du als Kind unbedingt haben?',
+    'Was ist das Netteste, das ein Fremder je für dich getan hat?',
+    'Womit bringst du andere zuverlässig zum Lachen?',
+    'Auf welche Sache in deiner Wohnung könntest du nicht verzichten?',
+    'Welcher Ort auf der Welt hat dich am meisten beeindruckt?',
+    'Was ist das Beste, das dir diese Woche passiert ist?',
+    'Was ist der erste Gedanke, den du morgens hast?',
+    'Was ist deine liebste Art, Zeit zu verschwenden?',
+    'Welches Hobby hast du aufgegeben und vermisst es heimlich?',
+    'Was wäre dein perfektes Wochenende?',
+    'Was machst du, wenn du schlechte Laune hast und es niemandem zeigen willst?',
+    'Welche Serie oder welches Buch hast du mehrfach durchgezogen?',
+    'Wofür gibst du zu viel Geld aus?',
+    'Was hast du zuletzt zum ersten Mal gemacht?',
+    'Welche Frage würdest du gern jedem stellen, den du kennenlernst?',
+    'Was findest du an dir körperlich am angenehmsten?',
+    'Was war dein bester Fehlkauf?'
+  ].map(q=>D('dt','nice','Nice to Know','var(--c1)',1,q)),
+
+  // Ask me Anything · int 3
+  ...[
+    'Welche Meinung von dir teilen die meisten in deinem Umfeld nicht?',
+    'Wann hast du dich zuletzt wirklich unverstanden gefühlt?',
+    'Welchen Teil deiner Persönlichkeit versteckst du im Alltag?',
+    'Was nagt an dir, ohne dass du es aussprichst?',
+    'Worüber machst du dir aktuell die meisten Gedanken?',
+    'Wann hast du jemanden enttäuscht und wie gehst du heute damit um?',
+    'Welche Erwartung von anderen empfindest du als erdrückend?',
+    'Wann fühlst du dich am unsichersten und was hilft dann?',
+    'Welche Grenze überschreitest du bei dir selbst immer wieder?',
+    'Was an dir hast du noch nicht vollständig akzeptiert?',
+    'Wovor hast du mehr Angst: zu scheitern oder es nicht zu versuchen?',
+    'Welche Rolle in deinem Leben fühlt sich nicht ganz echt an?',
+    'Welche Lüge erzählst du dir selbst manchmal?',
+    'Womit vergleichst du dich, obwohl es dir nichts bringt?',
+    'Welche Emotion fällt dir am schwersten zu zeigen?',
+    'Wann hast du zuletzt um Hilfe gebeten und wie hat es sich angefühlt?',
+    'Welche Entscheidung hast du innerlich noch nicht abgeschlossen?',
+    'Wann wirst du defensiv und weißt gleichzeitig, dass der andere recht hat?',
+    'Was erwartest du von anderen, das du selbst nicht einhältst?',
+    'Was würdest du nie zugeben, außer heute?',
+    'Bei welchem Thema machst du innerlich sofort zu?',
+    'Wem gibst du zu viel Energie und bekommst zu wenig zurück?',
+    'Was hältst du für deine größte Ausrede?',
+    'Wann hast du zuletzt gelogen und warum?'
+  ].map(q=>D('dt','ask','Ask me Anything','var(--c2)',3,q)),
+
+  // Deep Talk · int 4
+  ...[
+    'Was macht dein Leben für dich bedeutsam?',
+    'Wovor hast du am meisten Angst, wenn du an deine Zukunft denkst?',
+    'Was würdest du tun, wenn du wüsstest, dass du nicht scheitern kannst?',
+    'Wann hast du dich zuletzt wirklich frei gefühlt?',
+    'Was ist der Preis, den du für dein jetziges Leben zahlst?',
+    'Was möchtest du erleben, bevor du stirbst?',
+    'Was glaubst du, werden Menschen nach deinem Tod über dich sagen?',
+    'Was war das Schwierigste, das du über dich selbst herausgefunden hast?',
+    'Wann fühlst du dich mit etwas Größerem verbunden als dir selbst?',
+    'Was hast du noch nie laut gesagt, obwohl du es weißt?',
+    'Wer bist du, wenn niemand zuschaut, und wer, wenn alle schauen?',
+    'Was ist der tiefste Widerspruch in dir?',
+    'Was hast du dir selbst noch nicht vergeben?',
+    'Welche Version von dir hast du aufgegeben, um dazuzugehören?',
+    'Was fehlt dir, das du dir selbst nicht gibst?',
+    'Wem schuldest du ein ehrliches Gespräch?',
+    'Wann warst du dir zuletzt treu, auch wenn es unbequem war?',
+    'Wie wäre dein Leben, wenn dir die Meinung anderer egal wäre?',
+    'Was liebst du an dir ohne jede Einschränkung?',
+    'Was ist das Ehrlichste, das du über deine Lebensrichtung sagen kannst?',
+    'Was würde dein Ich in 20 Jahren dir jetzt sagen?',
+    'Was ist die größte Wahrheit, die du über das Leben gelernt hast?',
+    'Was in deinem Leben ist reine Gewohnheit und keine Entscheidung mehr?',
+    'Welchen Schmerz trägst du, den niemand sieht?',
+    'Was würdest du bereuen, wenn morgen Schluss wäre?',
+    'Was hält dich davon ab, das Leben zu führen, das du willst?'
+  ].map(q=>D('dt','deep','Deep Talk','var(--c4)',4,q)),
+
+  // Special · int 2
+  ...[
+    'Tauscht die Plätze. Die andere Person stellt die nächste Frage.',
+    'Joker: Stelle selbst eine Frage. Die ehrlichste, die du dich traust.',
+    'Sag der anderen Person etwas, das du an ihr bewunderst, ohne sie anzusehen.',
+    'Schweigerunde: 60 Sekunden. Kein Wort. Nur Blickkontakt.',
+    'Jeder wählt die nächste Frage für den anderen aus.',
+    'Gesteht euch etwas Kleines, das euch am anderen nervt. Liebevoll.',
+    'Beantwortet die nächste Frage beide gleichzeitig. Erst schreiben, dann vergleichen.',
+    'Sag in einem Satz, was du heute Abend hier wirklich suchst.',
+    'Beschreibt euch gegenseitig in drei Worten. Ohne Rücksicht.',
+    'Stellt euch gegenseitig die Frage, die ihr am meisten fürchtet.',
+    'Sagt euch abwechselnd, was ihr am anderen zuletzt unterschätzt habt.',
+    'Einer erzählt fünf Minuten am Stück. Der andere unterbricht nicht.'
+  ].map(q=>D('dt','spec','Special','var(--c2)',2,q,true)),
+];
+
+/* ───── FEUER ───── */
+const FR = [
+  // Flirt int 3
+  ...[
+    'Schau der anderen Person 30 Sekunden in die Augen. Wer zuerst lächelt, zieht etwas aus.',
+    'Flüstere ihr ins Ohr, was du gerade an ihr attraktiv findest.',
+    'Beschreibe langsam, was du dir für den Rest des Abends vorstellst.',
+    'Nimm ihre Hand und führe sie an eine Stelle, die sie heute noch nicht berührt hat.',
+    'Sag ihr, welche Stelle an ihrem Körper du jetzt am liebsten berühren würdest.',
+    'Schreib ihr eine Nachricht, die du normalerweise nie abschicken würdest. Zeig sie ihr.',
+    'Küss sie genau dort, wo du selbst am liebsten geküsst wirst.',
+    'Setz dich auf ihren Schoß. Bleibt so bis zur nächsten Karte.',
+    'Erzähl ihr, was du mit ihr tun würdest, wenn ihr jetzt allein wärt.',
+    'Leg deine Hand auf ihren Oberschenkel und lass sie dort, während ihr weiterredet.',
+    'Sag ihr, wann du sie heute zum ersten Mal begehrt hast.',
+    'Halte 60 Sekunden Blickkontakt, während sie dir sagt, was sie will.'
+  ].map(q=>D('fr','flirt','Flirt','var(--c3)',3,q,true)),
+
+  // Flirt int 4
+  ...[
+    'Zeig ihr an ihrem Hals, wie du geküsst werden willst.',
+    'Beschreibe mit geschlossenen Augen, was du gerade mit ihr tun würdest. Laut.',
+    'Führe ihre Hand langsam dorthin, wo du berührt werden möchtest.',
+    'Flüstere ihr ins Ohr, was du dir für heute Nacht wünschst. Unzensiert.',
+    'Küss sie, aber fang nicht an den Lippen an.',
+    'Sag ihr, was du dir von ihrem Mund wünschst.',
+    'Gib ihr eine Massage. Sie bestimmt, wo du anfängst und wie fest.',
+    'Zeig ihr mit Händen und Körper, nicht mit Worten, was du willst.',
+    'Beschreibe Schritt für Schritt, wie du dir die nächste Stunde vorstellst. Sie darf nicht unterbrechen.',
+    'Sag ihr, was du magst, und zeig ihr dann, wie sie es tun soll.',
+    'Küss sie so lange, bis sie sich von dir löst.',
+    'Sag ihr drei Dinge, die du an ihrem Körper nicht mehr aus dem Kopf bekommst.'
+  ].map(q=>D('fr','flirt','Flirt','var(--c3)',4,q,true)),
+
+  // Flirt int 5
+  ...[
+    'Zieh ihr etwas aus. Langsam. Kein Wort.',
+    'Sag ihr so explizit wie möglich, was du im Bett von ihr willst.',
+    'Führe ihre Hände über deinen ganzen Körper. Du bestimmst die Route.',
+    'Zeig ihr, wie du am liebsten erregt wirst.',
+    'Küss sie 60 Sekunden ohne abzusetzen.',
+    'Erzähl ihr deine Fantasie über sie. Alle Details.',
+    'Flüstere ihr die expliziteste Version dessen, was du jetzt willst.',
+    'Zeig, statt zu sagen, was als Nächstes passieren soll.',
+    'Küss sie so, dass sie genau weiß, was danach kommt.',
+    'Leg die Karten weg. Fang an.'
+  ].map(q=>D('fr','flirt','Flirt','var(--c3)',5,q,true)),
+
+  // Dare int 3
+  ...[
+    'Ihr habt euch gerade erst kennengelernt. Wer macht den ersten Flirtversuch?',
+    'Einer verbindet dem anderen die Augen und berührt sein Gesicht. 60 Sekunden, schweigend.',
+    'Schreibt beide auf, was ihr euch für heute Nacht wünscht. Tauscht aus, ohne zu kommentieren.',
+    'Einer führt den anderen mit verbundenen Augen durch den Raum. Der Blinde lässt sich fallen.',
+    'Tanzt zusammen. Kein Abstand. Wer Abstand hält, zieht etwas aus.',
+    'Macht ein Foto zusammen. Das sinnlichste, das ihr hinbekommt.',
+    'Setzt euch so nah, dass ihr euch berührt. Eine Minute Blickkontakt, kein Wort.',
+    'Schickt euch jetzt die Nachricht, die ihr selbst am liebsten bekommen würdet.',
+    'Einer macht dem anderen drei Minuten lang Komplimente. Nur über den Körper.',
+    'Einer sitzt, der andere steht. Zwei Minuten. Ihr entscheidet, was passiert.'
+  ].map(q=>D('fr','dare','Dare','var(--fr)',3,q,true)),
+
+  // Dare int 4
+  ...[
+    'Einer zieht ein Kleidungsstück aus. Der andere entscheidet welches.',
+    'Strip-Fragen: Wer eine Frage nicht beantwortet, zieht etwas aus.',
+    'Rollenspiel: Einer bestimmt, einer gehorcht. Fünf Minuten.',
+    'Einer erzählt eine Fantasie. Der andere hört zu und reagiert nicht mit Worten.',
+    'Gebt euch eine Massage. Der Empfänger sagt laut, was er will.',
+    'Einer sagt genau, wo und wie er berührt werden will. Der andere setzt es um.',
+    'Küsst euch. Der andere gibt vor: langsam, ungeduldig oder als wäre es das letzte Mal.',
+    'Einer verbindet dem anderen die Augen. Drei Minuten. Der Sehende entscheidet.',
+    'Fünf Minuten macht ihr, was der andere sagt. Dann tauscht ihr.',
+    'Zeigt euch eure empfindlichste Stelle. Dann kümmert euch zwei Minuten darum.'
+  ].map(q=>D('fr','dare','Dare','var(--fr)',4,q,true)),
+
+  // Dare int 5
+  ...[
+    'Zieht euch gegenseitig aus. Langsam, abwechselnd, kein Wort.',
+    'Einer hat fünf Minuten die komplette Kontrolle. Dann tauscht ihr.',
+    'Ja oder Mehr: Einer berührt, der andere sagt nur diese zwei Worte.',
+    'Stellt euch vor, es ist das erste Mal. Fangt so an.',
+    'Einer beschreibt explizit, was er für die nächste Stunde will. Der andere plant.',
+    'Schreibt auf, was ihr nie ausprobiert habt und wolltet. Tauscht aus. Entscheidet.',
+    'Rollenspiel: Fremde in einem Hotel. Es klopft. Ihr entscheidet den Rest.',
+    'Einer trägt eine Augenbinde. Der andere tut, was er selbst am liebsten mag.',
+    'Ihr habt zehn Minuten, bis jemand heimkommt. Handelt entsprechend.',
+    'Legt die Karten weg. Ihr wisst, was ihr wollt.'
+  ].map(q=>D('fr','dare','Dare','var(--fr)',5,q,true)),
+
+  // Geständnis int 3
+  ...[
+    'Was war der Moment heute, in dem du die andere Person am stärksten begehrt hast?',
+    'Ich habe nie zugegeben, wie sehr mich ihr Mund ablenkt.',
+    'Welche Berührung von ihr bringt dich sofort auf andere Gedanken?',
+    'Ich rücke manchmal absichtlich näher, nur um zu sehen, ob sie es merkt.',
+    'Welche Stelle an ihr fasziniert dich, die du noch nie berührt hast?',
+    'Was geht dir wirklich durch den Kopf, wenn du sie küsst?',
+    'Wie oft hast du dir vorgestellt, was unter ihren Klamotten ist?',
+    'Was war dein letzter Gedanke an sie, bevor du eingeschlafen bist?',
+    'Was an ihr lenkt dich so ab, dass du den Faden verlierst?',
+    'Wann hast du sie zuletzt so angeschaut, dass dein Puls hochging?'
+  ].map(q=>D('fr','conf','Geständnis','var(--c4)',3,q)),
+
+  // Geständnis int 4
+  ...[
+    'Was willst du im Bett von ihr, das du nie laut gesagt hast?',
+    'Welche Fantasie hattest du über sie? Heute sagst du sie.',
+    'Was ist die sinnlichste Erinnerung, die du an sie hast? Mit allem.',
+    'Wie oft denkst du an Sex mit ihr und in welchen Situationen?',
+    'Was willst du von ihr im Bett und hast nie gefragt?',
+    'Was würdest du tun, wenn ihr jetzt allein wärt und nichts euch bremst?',
+    'Welcher Körperteil von ihr törnt dich am meisten an und warum genau der?',
+    'Welchen sexuellen Wunsch hast du, bei dem du unsicher warst, ihn je auszusprechen?',
+    'Was wärst du bereit auszuprobieren, das ihr noch nicht hattet?',
+    'Wie fühlt es sich an, wenn sie dich berührt? Beschreib es genau.'
+  ].map(q=>D('fr','conf','Geständnis','var(--c4)',4,q)),
+
+  // Geständnis int 5
+  ...[
+    'Gesteh deine expliziteste Fantasie über sie. Kein Detail auslassen.',
+    'Was wünschst du dir, dass sie mit dir anstellt? Ohne Filter.',
+    'Welche sexuelle Erfahrung hattest du nie und willst sie heute Nacht?',
+    'Was bringt dich am schnellsten in Stimmung und hat sie das schon getan?',
+    'Welches Szenario erregt dich insgeheim am meisten?',
+    'Was wärst du bereit zu tun oder tun zu lassen, wenn sie es sich wünscht?',
+    'Was ist die ungefilterte Version dessen, was du gerade von ihr willst?',
+    'Was stellst du dir vor, wenn du sie ansiehst? Das Expliziteste.',
+    'Sag laut, was du willst. Dann mach es.',
+    'Was ist deine Grenze und wie nah warst du ihr schon?'
+  ].map(q=>D('fr','conf','Geständnis','var(--c4)',5,q)),
+];
+
+const DECKS = {pt:PT, dt:DT, fr:FR};
+const DECKNAME = {pt:'Pillow Talk', dt:'Deep Talk', fr:'Feuer'};
+
+const INT_DESC = {
+  1:'Leicht und locker. Nichts, was jemanden in Verlegenheit bringt.',
+  2:'Offen, aber unverfänglich. Gute Wahl für ein erstes Treffen.',
+  3:'Persönlich. Hier fangen echte Gespräche an, erste Berührungen sind dabei.',
+  4:'Verletzlich und körperlich. Nur wenn ihr euch vertraut.',
+  5:'Kompromisslos. Explizite Geständnisse und Dares ohne Umweg.'
+};
+
+/* ══════════════════════════════════════════
+   STATE
+   ══════════════════════════════════════════ */
+let S = {
+  mode:'session', len:30, maxInt:3,
+  decks:{pt:true, dt:true, fr:false},
+  names:['Spieler 1','Spieler 2'],
+  queue:[], i:0, revealed:false,
+  favs:[], skipped:0, seen:0
+};
+
+/* ══════════════════════════════════════════
+   NAV
+   ══════════════════════════════════════════ */
+function show(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  window.scrollTo(0,0);
+}
+
+function goSetup(mode){
+  S.mode = mode;
+  document.getElementById('setupMode').textContent = mode==='session'?'Geführte Session':'Freies Spiel';
+  document.getElementById('fLen').style.display = mode==='session'?'block':'none';
+  show('scSetup');
+  updateCounts();
+}
+
+function quitGame(){
+  if(S.seen>2){ finish(); } else { show('scHome'); setAmb(false); }
+}
+
+function restart(){ goSetup(S.mode); setAmb(false); }
+
+/* ══════════════════════════════════════════
+   SETUP
+   ══════════════════════════════════════════ */
+function pickLen(v,el){
+  S.len=v;
+  document.querySelectorAll('#lenOpts .opt').forEach(o=>o.classList.remove('sel'));
+  el.classList.add('sel');
+  document.getElementById('lenV').textContent = v===999?'alle Karten':v+' Karten';
+  updateCounts();
+}
+
+function pickInt(v,el){
+  S.maxInt=v;
+  document.querySelectorAll('#intOpts .opt').forEach(o=>o.classList.remove('sel'));
+  el.classList.add('sel');
+  document.getElementById('intV').textContent=v;
+  document.getElementById('intDesc').textContent=INT_DESC[v];
+  if(v>=4 && !S.decks.fr){
+    S.decks.fr=true;
+    document.querySelector('[data-d="fr"]').classList.add('on');
+  }
+  updateCounts();
+}
+
+function tglDeck(d,el){
+  S.decks[d]=!S.decks[d];
+  el.classList.toggle('on',S.decks[d]);
+  updateCounts();
+}
+
+function buildPool(){
+  let p=[];
+  Object.keys(DECKS).forEach(d=>{ if(S.decks[d]) p=p.concat(DECKS[d]); });
+  return p.filter(c=>c.int<=S.maxInt);
+}
+
+function updateCounts(){
+  ['pt','dt','fr'].forEach(d=>{
+    const n = DECKS[d].filter(c=>c.int<=S.maxInt).length;
+    document.getElementById('ct'+d.charAt(0).toUpperCase()+d.slice(1)).textContent = n;
+  });
+  const pool=buildPool();
+  const btn=document.getElementById('startBtn');
+  btn.disabled = pool.length<3;
+  document.getElementById('poolHint').textContent =
+    pool.length<3 ? 'Wähle mindestens ein Deck' : pool.length+' Karten verfügbar';
+}
+
+/* ══════════════════════════════════════════
+   QUEUE BUILDING
+   ══════════════════════════════════════════ */
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}
+  return a;
+}
+
+function buildQueue(){
+  const pool = buildPool();
+
+  if(S.mode==='free'){ return shuffle([...pool]); }
+
+  // Session: build an arc across three acts
+  const n = Math.min(S.len===999?pool.length:S.len, pool.length);
+  const acts = [
+    {share:.30, lo:1, hi:Math.max(1,S.maxInt-2)},
+    {share:.40, lo:Math.max(1,S.maxInt-2), hi:Math.max(2,S.maxInt-1)},
+    {share:.30, lo:Math.max(2,S.maxInt-1), hi:S.maxInt}
+  ];
+
+  const used=new Set(); const out=[];
+
+  acts.forEach((a,ai)=>{
+    const want = ai===2 ? n-out.length : Math.round(n*a.share);
+    let band = shuffle(pool.filter(c=>!used.has(c) && c.int>=a.lo && c.int<=a.hi));
+    let take = band.slice(0,want);
+    // top up from anything left if band too small
+    if(take.length<want){
+      const rest = shuffle(pool.filter(c=>!used.has(c) && !take.includes(c)));
+      take = take.concat(rest.slice(0,want-take.length));
+    }
+    take.forEach(c=>used.add(c));
+    // inside an act, rise gently
+    take.sort((x,y)=>x.int-y.int);
+    out.push(...take);
+  });
+
+  return out.slice(0,n);
+}
+
+/* ══════════════════════════════════════════
+   GAME
+   ══════════════════════════════════════════ */
+function startGame(){
+  const a=document.getElementById('p1').value.trim();
+  const b=document.getElementById('p2').value.trim();
+  S.names=[a||'Spieler 1', b||'Spieler 2'];
+  const hasNames = !!(a||b);
+
+  S.queue=buildQueue();
+  S.i=0; S.favs=[]; S.skipped=0; S.seen=0; S.revealed=false;
+
+  document.getElementById('gMode').textContent = S.mode==='session'?'Session':'Freies Spiel';
+  document.getElementById('turnBox').classList.toggle('on',hasNames);
+  document.getElementById('arcBox').classList.toggle('on',S.mode==='session');
+
+  if(S.mode==='session') buildArc();
+
+  show('scGame');
+  render();
+}
+
+function buildArc(){
+  const bars=document.getElementById('arcBars');
+  bars.innerHTML='';
+  S.queue.forEach((c,i)=>{
+    const b=document.createElement('div');
+    b.className='arc-b';
+    b.style.height = (22*(c.int/5))+'px';
+    b.style.background = c.acc;
+    b.style.color = c.acc;
+    b.style.opacity=.22;
+    bars.appendChild(b);
+  });
+}
+
+function paintArc(){
+  const bars=document.getElementById('arcBars').children;
+  for(let i=0;i<bars.length;i++){
+    bars[i].classList.remove('now');
+    bars[i].style.opacity = i<S.i ? .5 : (i===S.i ? 1 : .18);
+    if(i===S.i) bars[i].classList.add('now');
+  }
+}
+
+function setAmb(fire){
+  document.getElementById('amb').classList.toggle('fire',fire);
+  document.getElementById('hw').style.color = fire?'var(--fr)':'var(--pt)';
+}
+
+function render(){
+  if(S.i>=S.queue.length){ finish(); return; }
+
+  const c=S.queue[S.i];
+  const card=document.getElementById('card');
+
+  card.classList.remove('flipped','go-l','go-r');
+  S.revealed=false;
+
+  const f=document.getElementById('faceF');
+  f.style.setProperty('--acc',c.acc);
+
+  document.getElementById('cCat').textContent=c.catL;
+  document.getElementById('cDeck').textContent=DECKNAME[c.deck];
+  document.getElementById('cQ').textContent=c.q;
+  document.getElementById('cQ').className='c-q'+(c.act?' act':'');
+  document.getElementById('cN').textContent=`${S.i+1} / ${S.queue.length}`;
+
+  let dots='';
+  for(let k=1;k<=5;k++) dots+=`<i class="${k<=c.int?'on':''}"></i>`;
+  document.getElementById('cInt').innerHTML=dots;
+
+  const isFav=S.favs.includes(c);
+  const fb=document.getElementById('favBtn');
+  fb.textContent = isFav?'★':'☆';
+  fb.classList.toggle('fav',isFav);
+
+  // turn
+  const t=S.i%2;
+  document.getElementById('turnName').textContent=S.names[t];
+  document.getElementById('turnDot').style.background=c.acc;
+
+  // top count + progress
+  document.getElementById('gCount').textContent=`${S.i+1} / ${S.queue.length}`;
+  const pct=Math.round(((S.i+1)/S.queue.length)*100);
+  const pf=document.getElementById('pFill');
+  pf.style.width=pct+'%';
+  pf.style.background=c.acc;
+  document.getElementById('pTxt').textContent=pct+' %';
+
+  document.getElementById('gHint').textContent='Karte antippen zum Aufdecken';
+  document.getElementById('nextBtn').textContent='Weiter';
+
+  setAmb(c.deck==='fr');
+  if(S.mode==='session') paintArc();
+}
+
+function flipCard(){
+  const card=document.getElementById('card');
+  S.revealed=!S.revealed;
+  card.classList.toggle('flipped',S.revealed);
+  if(S.revealed){
+    S.seen=Math.max(S.seen,S.i+1);
+    document.getElementById('gHint').textContent='Nehmt euch Zeit';
+  }
+}
+
+function nextCard(){
+  if(!S.revealed){ flipCard(); return; }
+  animateOut('go-l',()=>{ S.i++; render(); });
+}
+
+function prevCard(){
+  if(S.i===0) return;
+  animateOut('go-r',()=>{ S.i--; render(); });
+}
+
+function skipCard(){
+  S.skipped++;
+  animateOut('go-l',()=>{ S.i++; render(); });
+}
+
+function animateOut(cls,cb){
+  const card=document.getElementById('card');
+  card.classList.add(cls);
+  setTimeout(cb,300);
+}
+
+function tglFav(){
+  const c=S.queue[S.i];
+  const k=S.favs.indexOf(c);
+  if(k>=0) S.favs.splice(k,1); else S.favs.push(c);
+  const isFav=S.favs.includes(c);
+  const fb=document.getElementById('favBtn');
+  fb.textContent=isFav?'★':'☆';
+  fb.classList.toggle('fav',isFav);
+}
+
+/* ══════════════════════════════════════════
+   END
+   ══════════════════════════════════════════ */
+function finish(){
+  document.getElementById('eA').textContent=Math.min(S.seen,S.queue.length);
+  document.getElementById('eB').textContent=S.favs.length;
+  document.getElementById('eC').textContent=S.skipped;
+
+  const box=document.getElementById('favBox');
+  if(S.favs.length){
+    box.innerHTML='<div class="favs-h">Gemerkte Karten</div>'+
+      S.favs.map(c=>`<div class="fav-i">
+        <div class="fav-c" style="color:${c.acc}">${c.catL}</div>
+        <div class="fav-q">${c.q}</div>
+      </div>`).join('');
+  } else { box.innerHTML=''; }
+
+  const deep = S.queue.slice(0,S.seen).some(c=>c.int>=4);
+  document.getElementById('endS').textContent = deep
+    ? 'Was ihr jetzt macht, steht auf keiner Karte.'
+    : 'Beim nächsten Mal könnt ihr eine Stufe höher gehen.';
+
+  show('scEnd');
+  setAmb(false);
+}
+
+/* ══════════════════════════════════════════
+   INPUT
+   ══════════════════════════════════════════ */
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('scGame').classList.contains('on')) return;
+  if(e.key===' '||e.key==='Enter'){e.preventDefault(); S.revealed?nextCard():flipCard();}
+  if(e.key==='ArrowRight') nextCard();
+  if(e.key==='ArrowLeft') prevCard();
+  if(e.key==='f') tglFav();
+  if(e.key==='s') skipCard();
+});
+
+// swipe
+let tx=0,ty=0;
+const stage=document.querySelector('.stage');
+stage.addEventListener('touchstart',e=>{tx=e.changedTouches[0].clientX;ty=e.changedTouches[0].clientY;},{passive:true});
+stage.addEventListener('touchend',e=>{
+  const dx=e.changedTouches[0].clientX-tx;
+  const dy=e.changedTouches[0].clientY-ty;
+  if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)){
+    if(dx<0){ S.revealed?nextCard():flipCard(); } else { prevCard(); }
+  }
+},{passive:true});
+
+/* init */
+document.getElementById('intDesc').textContent=INT_DESC[3];
+updateCounts();
+</script>
+</body>
+</html>
