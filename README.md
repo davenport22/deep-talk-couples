@@ -10,10 +10,10 @@ Ein Gesprächsspiel für zwei. Von leichten Fragen bis dahin, wo es unbequem wir
 
 Ein Handy liegt in der Mitte, eine Person liest vor, beide antworten. Je dunkler die Karte, desto tiefer die Frage.
 
-- **382 Karten** auf Deutsch und Englisch: **Pillow Talk**, **Deep Talk**, **Feuer** (ab 18) und der Jahreswechsel
+- **396 Karten** auf Deutsch und Englisch: **Pillow Talk**, **Deep Talk**, **Feuer** (ab 18) und der Jahreswechsel
 - **Fünf Stufen**: leicht, offen, persönlich, verletzlich, explizit
 - **Abend beginnen**: 10, 20 oder 35 Karten, die langsam tiefer werden. Bevor es tiefer geht, fragt das Spiel nach.
-- **Jahreswechsel** (Dezember und Januar auf der Startseite, sonst über `#2027`): Rückblick, Zwischenstand, Ausblick. Am Ende steht ein gemeinsamer Satz fürs neue Jahr auf dem Bild. Die Jahreszahlen stellen sich selbst um.
+- **Jahreswechsel** (Dezember und Januar auf der Startseite, sonst über `#2027`): zu zweit oder mit Freunden. Rückblick, Zwischenstand, Ausblick. Am Ende steht ein gemeinsamer Satz fürs neue Jahr auf dem Bild. Die Jahreszahlen stellen sich selbst um.
 - **Frei ziehen**: Ihr wählt vor jeder Karte, wie tief sie sein soll.
 - **Eigene Karten** schreiben, als Datei sichern und laden
 - **Für beide Seiten**: Die Karte steht zweimal da, einmal für jede Seite des Tisches.

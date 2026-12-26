@@ -81,13 +81,14 @@
         "type": "string",
         "enum": [
           "couple",
+          "group",
           "undress",
           "blindfold",
           "roleplay",
           "closer"
         ]
       },
-      "description": "couple=needs shared history, undress/blindfold/roleplay=can be excluded before playing, closer=only ever dealt as the last card"
+      "description": "couple=needs shared history, group=deck ny only, dealt when friends play, undress/blindfold/roleplay=can be excluded before playing, closer=only ever dealt as the last card"
     },
     "seconds": {
       "type": "integer",

@@ -26,6 +26,7 @@ for (const c of cards) {
   if ((slot(c.question) || slot(c.questionEn)) && c.who !== 'one') err('{p} only works with who "one"');
   if (/\{(?!(pd?|old|new)\})/.test(c.question + c.questionEn)) err('unknown placeholder');
   if (c.deck !== 'ny' && /\{(old|new)\}/.test(c.question + c.questionEn)) err('{old} and {new} only work in deck ny');
+  if (c.deck !== 'ny' && c.tags?.includes('group')) err('tag "group" only works in deck ny');
   if (c.deck === 'ny' && !['back', 'now', 'ahead'].includes(c.category)) err('deck ny has the parts back, now and ahead');
 }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }

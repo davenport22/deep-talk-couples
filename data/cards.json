@@ -4893,5 +4893,215 @@
     "tags": [
       "closer"
     ]
+  },
+  {
+    "id": "ny-back-018",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Vergebt Preise für {old}: Jede Person in der Runde bekommt einen, niemand geht leer aus.",
+    "questionEn": "Hand out awards for {old}: everyone here gets one, nobody leaves empty-handed.",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-back-019",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Wer hatte {old} die beste Ausrede? Erzählt reihum eure und stimmt ab.",
+    "questionEn": "Who had the best excuse of {old}? Take turns telling yours, then vote.",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-back-020",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Welche Nachricht aus unserem Gruppenchat {old} gehört eingerahmt?",
+    "questionEn": "Which message from our group chat in {old} deserves a frame?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-back-021",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Wem aus dieser Runde willst du für etwas aus {old} danken?",
+    "questionEn": "Who in this group do you want to thank for something from {old}?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-back-022",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Was war {old} bei dir los, das hier noch niemand weiß?",
+    "questionEn": "What was going on with you in {old} that nobody here knows yet?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-now-015",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Zeigt auf drei mit dem Finger: Wer hält Vorsätze am längsten durch?",
+    "questionEn": "On three, everyone point: who sticks to resolutions the longest?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-now-016",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was schätzt du an der Person links von dir und hast es noch nie gesagt?",
+    "questionEn": "What do you value about the person on your left and have never told them?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-now-017",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Wann hättest du uns zuletzt gebraucht und hast nichts gesagt?",
+    "questionEn": "When did you last need us and not say anything?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-now-018",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Wonach fragt dich hier nie jemand, obwohl du gern davon erzählen würdest?",
+    "questionEn": "What does nobody here ever ask you about, though you’d love to talk about it?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-ahead-020",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Jede Person nennt zwei echte Pläne für {new} und einen erfundenen. Die anderen raten.",
+    "questionEn": "Everyone names two real plans for {new} and one made-up one. The others guess.",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-ahead-021",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Sagt reihum für die Person links von euch voraus, was {new} passiert. Nur Gutes.",
+    "questionEn": "Go round and predict what {new} holds for the person on your left. Good things only.",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-ahead-022",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": true,
+    "who": "both",
+    "question": "Schließt eine Wette für {new} ab. Der Einsatz soll harmlos und lustig sein.",
+    "questionEn": "Make a bet for {new}. Keep the stakes harmless and funny.",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-ahead-023",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Woran soll dich diese Runde {new} erinnern?",
+    "questionEn": "What should this group remind you of in {new}?",
+    "tags": [
+      "group"
+    ]
+  },
+  {
+    "id": "ny-ahead-024",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Bei welchem Plan für {new} sollen wir nachfragen, ob du dranbleibst?",
+    "questionEn": "Which plan for {new} should we keep asking you about?",
+    "tags": [
+      "group"
+    ]
   }
 ]

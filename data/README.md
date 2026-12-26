@@ -32,7 +32,7 @@
 | `who` | `each`: the partner reads it aloud and both answer, so "ich/mir" is the reader. `one`: the person whose turn it is does it. `both`: you do it together |
 | `{p}`, `{pd}` | The other person's name. `{pd}` is the German dative ("deinem Gegenüber" without names). Only with `who: "one"` |
 | `{old}`, `{new}` | Only in deck `ny`: the year that ends and the year that starts. Never write a year into a card. The deck has three parts, `back`, `now` and `ahead`, dealt in that order |
-| `tags` | `couple` needs shared history and is left out for people who just met. `undress`, `blindfold`, `roleplay` can be excluded before playing. `closer` is only dealt as the last card |
+| `tags` | `couple` needs shared history and is left out for people who just met and for friends. `group` is only dealt when friends play the turn of the year. `undress`, `blindfold`, `roleplay` can be excluded before playing. `closer` is only dealt as the last card |
 | `seconds` | Adds a timer |
 
 ## Writing cards
