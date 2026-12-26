@@ -226,6 +226,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .qi .round{margin:-6px 0;z-index:1}
 .form{display:grid;gap:10px}
 #vowBox label{display:block;margin-bottom:8px;font-weight:600}
+.thanks{text-align:center;text-wrap:balance}
+.foot a,.thanks a{color:var(--cream);text-underline-offset:3px;display:inline-block;padding:6px 2px}
 #vow:not([hidden]){display:block;margin-bottom:8px;font:400 1.0625rem/1.35 var(--serif);color:var(--cream)}
 .season{display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 18px 8px 12px;border-radius:16px;text-align:left;color:var(--on);transition:transform .14s var(--out)}
 .season.stock{box-shadow:none}.acts:has(.season:not([hidden])){grid-template-columns:1fr 1fr}.acts:has(.season:not([hidden])) .btn{padding-inline:8px}.season,#resume{grid-column:1/-1}#home:has(.season:not([hidden])) .fan{height:min(30dvh,290px);--w:min(18.5dvh,34vw,160px)}
@@ -328,7 +330,7 @@ dialog ol b{display:block;text-wrap:balance;font:400 1.1875rem/1.3 var(--serif)}
     <button class="btn btn-s" id="goFree" data-t="goFree"></button>
   </div>
   <nav class="links"><button class="quiet" id="goHow" data-t="how"></button><button class="quiet" id="goFavs"></button><button class="quiet" id="goOwn" data-t="own"></button></nav>
-  <p class="foot"><span id="vow" hidden></span><span data-t="foot"></span></p>
+  <p class="foot"><span id="vow" hidden></span><span data-t="foot"></span> <a href="https://ko-fi.com/davidschneiderbauer" target="_blank" rel="noopener noreferrer" data-t="kofi"></a></p>
 </div></section>
 
 <section class="scr" id="setup"><div class="col">
@@ -357,6 +359,7 @@ dialog ol b{display:block;text-wrap:balance;font:400 1.1875rem/1.3 var(--serif)}
   <div class="bar"><button class="round" data-home data-al="home"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="end"><h1 tabindex="-1" id="endT"></h1><div id="vowBox" hidden><label for="vowIn" id="vowL"></label><input class="inp" id="vowIn" maxlength="90" autocomplete="off" enterkeyhint="done"></div><canvas id="poster" width="1080" height="1350" role="img"></canvas>
     <div class="acts"><button class="btn btn-p" id="share" data-t="share"></button><button class="btn btn-s" data-home data-t="home"></button><button class="quiet" id="unend" data-t="unend"></button></div>
+    <p class="thanks"><span data-t="thanks"></span> <a href="https://ko-fi.com/davidschneiderbauer" target="_blank" rel="noopener noreferrer" data-t="kofi"></a></p>
     <div class="listing" id="endFavs" hidden><h2 data-t="endFavs"></h2><ul class="qs"></ul></div>
   </div>
 </div></section>
@@ -778,7 +781,7 @@ de:{
   lead:'Ein Handy in der Mitte, zwei Menschen und Fragen, die mit dem Abend tiefer gehen.',
   goSession:'Abend beginnen', goFree:'Frei ziehen', resume:n=>`Weiterspielen, Karte ${n}`, resumeFree:'Weiterspielen',
   yearB:n=>`${n} zu zweit`, yearD:(o,n)=>`${o} abschließen, ${n} anfangen`, setupY:(o,n)=>`Von ${o} nach ${n}`, vow:(y,s)=>`Euer Satz für ${y}: „${s}“`, vowL:y=>`Euer Satz für ${y}. Er kommt aufs Bild.`, endY:o=>`Das war euer ${o}`,
-  chapY:{now:o=>`Genug von ${o} erzählt. Wie geht es euch jetzt?`,ahead:(o,n)=>`Und jetzt nach vorn. Was wird aus ${n}?`}, chapYP:'Kurze Pause, etwas nachschenken.', go2:'Weiter',
+  chapY:{now:o=>`Genug von ${o} erzählt. Wie geht es euch jetzt?`,ahead:(o,n)=>`Und jetzt nach vorn. Was wird aus ${n}?`}, chapYP:'Kurze Pause, etwas nachschenken.', go2:'Weiter', kofi:'Kaffee spendieren', thanks:'Hat euch der Abend gefallen?',
   how:'So geht’s', favs:'Gemerkt', own:'Eigene Karten', foot:'Kostenlos. Kein Konto, kein Tracking, alles bleibt auf diesem Gerät.',
   back:'Zurück', home:'Startseite', close:'Schließen', pause:'Pause', adjust:'Anpassen', playing:'Spiel',
   setupS:'Euer Abend', setupF:'Frei ziehen', youTwo:'Ihr zwei', name:i=>`Name ${i} (optional)`, together:'Wir sind zusammen', fresh:'Wir lernen uns kennen',
@@ -809,7 +812,7 @@ en:{
   lead:'One phone in the middle, two people, and questions that go deeper as the evening does.',
   goSession:'Start the evening', goFree:'Draw freely', resume:n=>`Continue at card ${n}`, resumeFree:'Continue',
   yearB:n=>`${n} for two`, yearD:(o,n)=>`Wrap up ${o}, begin ${n}`, setupY:(o,n)=>`From ${o} to ${n}`, vow:(y,s)=>`Your sentence for ${y}: “${s}”`, vowL:y=>`Your sentence for ${y}. It goes on the picture.`, endY:o=>`That was your ${o}`,
-  chapY:{now:o=>`Enough about ${o}. How are you two right now?`,ahead:(o,n)=>`Now look ahead. What will you make of ${n}?`}, chapYP:'Take a short break, refill your glasses.', go2:'Go on',
+  chapY:{now:o=>`Enough about ${o}. How are you two right now?`,ahead:(o,n)=>`Now look ahead. What will you make of ${n}?`}, chapYP:'Take a short break, refill your glasses.', go2:'Go on', kofi:'Buy me a coffee', thanks:'Did you enjoy the evening?',
   how:'How to play', favs:'Saved', own:'Your cards', foot:'Free. No account, no tracking, everything stays on this device.',
   back:'Back', home:'Home', close:'Close', pause:'Pause', adjust:'Adjust', playing:'Game',
   setupS:'Your evening', setupF:'Draw freely', youTwo:'You two', name:i=>`Name ${i} (optional)`, together:'We’re together', fresh:'Getting to know each other',

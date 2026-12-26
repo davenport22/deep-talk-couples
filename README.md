@@ -26,7 +26,7 @@ Ein Handy liegt in der Mitte, eine Person liest vor, beide antworten. Je dunkler
 
 ## Datenschutz
 
-Kein Konto, kein Tracking, keine fremden Server. Schriften und Karten stecken in der Datei, und eine Content Security Policy verbietet der Seite Verbindungen nach außen. Namen, gemerkte und eigene Karten und der Satz fürs neue Jahr liegen nur im Browser und lassen sich unter „Gemerkt“ löschen.
+Kein Konto, kein Tracking, keine fremden Server. Schriften und Karten stecken in der Datei, und eine Content Security Policy verbietet der Seite Verbindungen nach außen. Der Ko-fi-Link öffnet erst beim Antippen eine fremde Seite. Namen, gemerkte und eigene Karten und der Satz fürs neue Jahr liegen nur im Browser und lassen sich unter „Gemerkt“ löschen.
 
 ## Entwickeln
 
@@ -49,6 +49,10 @@ node tools/cards.mjs
 - [x] Offline und installierbar
 - [ ] Synchronisation zwischen Geräten über ein optionales, selbst gehostetes Backend
 - [ ] Mehr als 1.000 Karten mit Beiträgen aus der Community
+
+## Unterstützen
+
+Das Spiel ist kostenlos und bleibt es. Wer mag, spendiert einen Kaffee: <https://ko-fi.com/davidschneiderbauer>
 
 ## Contributing
 
