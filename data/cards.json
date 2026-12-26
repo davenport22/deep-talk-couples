@@ -4237,5 +4237,661 @@
     "who": "each",
     "question": "Was ist für dich tabu, und was ist nur ungewohnt?",
     "questionEn": "What’s off limits for you, and what’s merely unfamiliar?"
+  },
+  {
+    "id": "ny-back-001",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Welcher Tag {old} war dein bester?",
+    "questionEn": "Which day of {old} was your best?"
+  },
+  {
+    "id": "ny-back-002",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Worüber hast du {old} am meisten gelacht?",
+    "questionEn": "What made you laugh the most in {old}?"
+  },
+  {
+    "id": "ny-back-003",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Welches Lied gehört für dich zu {old}?",
+    "questionEn": "Which song belongs to {old} for you?"
+  },
+  {
+    "id": "ny-back-004",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Was war {old} dein bester Kauf unter 50 Euro?",
+    "questionEn": "What was the best thing you bought for under 50 euros in {old}?"
+  },
+  {
+    "id": "ny-back-005",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Nehmt ein Handy und sucht je ein Foto aus {old}, das eine Geschichte braucht. Erzählt sie.",
+    "questionEn": "Take one phone and each find a photo from {old} that needs explaining. Tell the story."
+  },
+  {
+    "id": "ny-back-006",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 1,
+    "action": false,
+    "who": "both",
+    "question": "Vergebt zusammen drei Preise für {old}: bestes Essen, größte Panne, schönster Abend.",
+    "questionEn": "Hand out three awards for {old} together: best meal, biggest mishap, loveliest evening.",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-back-007",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was hast du {old} zum ersten Mal gemacht?",
+    "questionEn": "What did you do for the first time in {old}?"
+  },
+  {
+    "id": "ny-back-008",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was ist dir {old} gelungen, ohne dass es jemand bemerkt hat?",
+    "questionEn": "What did you get right in {old} that nobody noticed?"
+  },
+  {
+    "id": "ny-back-009",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Wer hat dein {old} besser gemacht, und weiß die Person das?",
+    "questionEn": "Who made your {old} better, and do they know?"
+  },
+  {
+    "id": "ny-back-010",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Welcher ganz normale Tag mit mir {old} ist dir geblieben?",
+    "questionEn": "Which perfectly ordinary day with me in {old} has stayed with you?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-back-011",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Wann hab ich dir {old} gutgetan, ohne es zu merken?",
+    "questionEn": "When was I good for you in {old} without noticing?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-back-012",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Welcher Monat war {old} dein schwerster?",
+    "questionEn": "Which month of {old} was your hardest?"
+  },
+  {
+    "id": "ny-back-013",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Was hast du {old} über dich gelernt, das du lieber nicht gewusst hättest?",
+    "questionEn": "What did you learn about yourself in {old} that you’d rather not have known?"
+  },
+  {
+    "id": "ny-back-014",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Wann hättest du mich {old} mehr gebraucht?",
+    "questionEn": "When did you need more of me in {old}?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-back-015",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Wofür aus {old} möchtest du mir noch danken?",
+    "questionEn": "What from {old} would you still like to thank me for?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-back-016",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Worum hast du {old} getrauert, auch wenn es klein klingt?",
+    "questionEn": "What did you grieve in {old}, even if it sounds small?"
+  },
+  {
+    "id": "ny-back-017",
+    "deck": "ny",
+    "category": "back",
+    "categoryLabel": "Rückblick",
+    "categoryLabelEn": "Looking back",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Wann hast du dich {old} neben mir allein gefühlt?",
+    "questionEn": "When did you feel alone next to me in {old}?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-now-001",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Wie voll ist dein Akku heute, von null bis hundert?",
+    "questionEn": "How full is your battery today, from zero to a hundred?"
+  },
+  {
+    "id": "ny-now-002",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Was hat dich diese Woche gefreut?",
+    "questionEn": "What made you happy this week?"
+  },
+  {
+    "id": "ny-now-003",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Welchen Vorsatz hast du schon öfter gebrochen als gehalten?",
+    "questionEn": "Which resolution have you broken more often than kept?"
+  },
+  {
+    "id": "ny-now-004",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Zählt abwechselnd auf, was bei euch gerade gut läuft. Schafft ihr zehn Dinge?",
+    "questionEn": "Take turns naming things that are going well between you. Can you get to ten?",
+    "tags": [
+      "couple"
+    ],
+    "seconds": 90
+  },
+  {
+    "id": "ny-now-005",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Wovon hattest du zuletzt zu viel, und wovon zu wenig?",
+    "questionEn": "What have you had too much of lately, and what too little?"
+  },
+  {
+    "id": "ny-now-006",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was machst du nur noch, weil du es immer gemacht hast?",
+    "questionEn": "What do you only still do because you’ve always done it?"
+  },
+  {
+    "id": "ny-now-007",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Welche Gewohnheit von uns soll genau so bleiben?",
+    "questionEn": "Which habit of ours should stay exactly as it is?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-now-008",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was hatten wir uns für {old} vorgenommen und nie gemacht?",
+    "questionEn": "What did we plan for {old} and never do?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-now-009",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Was schiebst du seit Monaten vor dir her?",
+    "questionEn": "What have you been putting off for months?"
+  },
+  {
+    "id": "ny-now-010",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Worüber machst du dir Sorgen, wenn du an {new} denkst?",
+    "questionEn": "What worries you when you think about {new}?"
+  },
+  {
+    "id": "ny-now-011",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Was trägst du gerade für uns beide, ohne dass ich es sehe?",
+    "questionEn": "What are you carrying for both of us right now that I don’t see?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-now-012",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Was willst du mit {old} endlich loslassen?",
+    "questionEn": "What do you finally want to let go of along with {old}?"
+  },
+  {
+    "id": "ny-now-013",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Welches Gespräch schieben wir vor uns her?",
+    "questionEn": "Which conversation do we keep putting off?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-now-014",
+    "deck": "ny",
+    "category": "now",
+    "categoryLabel": "Zwischenstand",
+    "categoryLabelEn": "Where we are",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Was hast du mir verziehen, ohne es mir zu sagen?",
+    "questionEn": "What have you forgiven me for without telling me?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-ahead-001",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Was ist für dich {new} in, und was ist out?",
+    "questionEn": "What’s in for you in {new}, and what’s out?"
+  },
+  {
+    "id": "ny-ahead-002",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": false,
+    "who": "each",
+    "question": "Welches Gericht willst du {new} kochen lernen?",
+    "questionEn": "Which dish do you want to learn to cook in {new}?"
+  },
+  {
+    "id": "ny-ahead-003",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": true,
+    "who": "one",
+    "question": "Erfinde einen Vorsatz für {p}, der Spaß macht und höchstens fünf Minuten dauert.",
+    "questionEn": "Invent a resolution for {p} that’s fun and takes five minutes at most."
+  },
+  {
+    "id": "ny-ahead-004",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Einigt euch auf einen Abend im nächsten Monat, der nur euch gehört. Tragt ihn gleich ein.",
+    "questionEn": "Agree on one evening next month that belongs only to you two. Put it in the calendar now."
+  },
+  {
+    "id": "ny-ahead-005",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": true,
+    "who": "both",
+    "question": "Plant in zwei Minuten einen Ausflug für {new}, der fast nichts kostet.",
+    "questionEn": "Plan a day out for {new} in two minutes. It should cost next to nothing.",
+    "seconds": 120
+  },
+  {
+    "id": "ny-ahead-006",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Wovon willst du {new} mehr, und wovon weniger?",
+    "questionEn": "What do you want more of in {new}, and what less?"
+  },
+  {
+    "id": "ny-ahead-007",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Welches Wort soll über deinem {new} stehen?",
+    "questionEn": "Which one word should stand over your {new}?"
+  },
+  {
+    "id": "ny-ahead-008",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was willst du {new} ausprobieren, auch wenn du schlecht darin bist?",
+    "questionEn": "What do you want to try in {new}, even if you’re bad at it?"
+  },
+  {
+    "id": "ny-ahead-009",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": false,
+    "who": "each",
+    "question": "Was willst du {new} nur für dich machen, ohne mich?",
+    "questionEn": "What do you want to do just for yourself in {new}, without me?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-ahead-010",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 2,
+    "action": true,
+    "who": "both",
+    "question": "Erfindet ein kleines Ritual für {new}, das jede Woche in zehn Minuten passt.",
+    "questionEn": "Invent a small ritual for {new} that fits into ten minutes a week."
+  },
+  {
+    "id": "ny-ahead-011",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Stell dir Silvester {new} vor. Was müsste passiert sein, damit du sagst: Das war ein gutes Jahr?",
+    "questionEn": "Picture New Year’s Eve {new}. What would have to have happened for you to call it a good year?"
+  },
+  {
+    "id": "ny-ahead-012",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Wobei brauchst du {new} Hilfe, und von wem?",
+    "questionEn": "What will you need help with in {new}, and from whom?"
+  },
+  {
+    "id": "ny-ahead-013",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Was soll ich dich {new} öfter fragen?",
+    "questionEn": "What should I ask you more often in {new}?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-ahead-014",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 3,
+    "action": false,
+    "who": "each",
+    "question": "Worauf sollen wir {new} besser aufpassen?",
+    "questionEn": "What should we take better care of in {new}?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-ahead-015",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Welche Entscheidung steht {new} an, vor der du dich drückst?",
+    "questionEn": "Which decision is coming in {new} that you’re avoiding?"
+  },
+  {
+    "id": "ny-ahead-016",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Welche Hoffnung für {new} traust du dich kaum auszusprechen?",
+    "questionEn": "Which hope for {new} do you hardly dare say out loud?"
+  },
+  {
+    "id": "ny-ahead-017",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 4,
+    "action": false,
+    "who": "each",
+    "question": "Was müsste sich {new} zwischen uns ändern, damit es dir leichter geht?",
+    "questionEn": "What would have to change between us in {new} to make things easier for you?",
+    "tags": [
+      "couple"
+    ]
+  },
+  {
+    "id": "ny-ahead-018",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": false,
+    "who": "both",
+    "question": "Findet einen gemeinsamen Satz für {new}. Es muss kein Vorsatz sein, ein Wunsch reicht.",
+    "questionEn": "Find one sentence for {new} that you both like. It doesn’t have to be a resolution, a wish will do.",
+    "tags": [
+      "closer"
+    ]
+  },
+  {
+    "id": "ny-ahead-019",
+    "deck": "ny",
+    "category": "ahead",
+    "categoryLabel": "Ausblick",
+    "categoryLabelEn": "What’s next",
+    "intensity": 1,
+    "action": false,
+    "who": "both",
+    "question": "Was macht ihr {new} auf jeden Fall zusammen? Sagt es in einem Satz.",
+    "questionEn": "What will you definitely do together in {new}? Say it in one sentence.",
+    "tags": [
+      "closer"
+    ]
   }
 ]

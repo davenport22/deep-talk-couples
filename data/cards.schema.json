@@ -20,7 +20,7 @@
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^(pt|dt|fr)-[a-z]+-\\d{3}$",
+      "pattern": "^(pt|dt|fr|ny)-[a-z]+-\\d{3}$",
       "description": "Stable identifier: deck-category-number"
     },
     "deck": {
@@ -28,9 +28,10 @@
       "enum": [
         "pt",
         "dt",
-        "fr"
+        "fr",
+        "ny"
       ],
-      "description": "Deck code: pt=Pillow Talk, dt=Deep Talk, fr=Feuer"
+      "description": "Deck code: pt=Pillow Talk, dt=Deep Talk, fr=Feuer, ny=turn of the year"
     },
     "category": {
       "type": "string",
@@ -54,7 +55,7 @@
     "question": {
       "type": "string",
       "minLength": 5,
-      "description": "German text. With who=one, {p} becomes the other person's name (nominative/accusative) and {pd} the dative form"
+      "description": "German text. With who=one, {p} becomes the other person's name (nominative/accusative) and {pd} the dative form. In deck ny, {old} and {new} become the year that ends and the year that starts"
     },
     "categoryLabelEn": {
       "type": "string",

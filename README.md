@@ -2,7 +2,7 @@
 
 Ein Gesprächsspiel für zwei. Von leichten Fragen bis dahin, wo es unbequem wird.
 
-**Spielen:** <https://davenport22.github.io/deep-talk-couples/> oder `index.html` herunterladen und öffnen.
+**Spielen:** <https://deep-talk-couples.pages.dev> oder `index.html` herunterladen und öffnen.
 
 ![Fünf aufgefächerte Karten, von Hellgelb bis Dunkelrot](assets/share.png)
 
@@ -10,9 +10,10 @@ Ein Gesprächsspiel für zwei. Von leichten Fragen bis dahin, wo es unbequem wir
 
 Ein Handy liegt in der Mitte, eine Person liest vor, beide antworten. Je dunkler die Karte, desto tiefer die Frage.
 
-- **332 Karten** auf Deutsch und Englisch, in drei Decks: **Pillow Talk**, **Deep Talk** und **Feuer** (ab 18)
+- **382 Karten** auf Deutsch und Englisch: **Pillow Talk**, **Deep Talk**, **Feuer** (ab 18) und der Jahreswechsel
 - **Fünf Stufen**: leicht, offen, persönlich, verletzlich, explizit
 - **Abend beginnen**: 10, 20 oder 35 Karten, die langsam tiefer werden. Bevor es tiefer geht, fragt das Spiel nach.
+- **Jahreswechsel** (Dezember und Januar auf der Startseite, sonst über `#2027`): Rückblick, Zwischenstand, Ausblick. Am Ende steht ein gemeinsamer Satz fürs neue Jahr auf dem Bild. Die Jahreszahlen stellen sich selbst um.
 - **Frei ziehen**: Ihr wählt vor jeder Karte, wie tief sie sein soll.
 - **Eigene Karten** schreiben, als Datei sichern und laden
 - **Für beide Seiten**: Die Karte steht zweimal da, einmal für jede Seite des Tisches.
@@ -25,7 +26,7 @@ Ein Handy liegt in der Mitte, eine Person liest vor, beide antworten. Je dunkler
 
 ## Datenschutz
 
-Kein Konto, kein Tracking, keine fremden Server. Schriften und Karten stecken in der Datei, und eine Content Security Policy verbietet der Seite Verbindungen nach außen. Namen, gemerkte und eigene Karten liegen nur im Browser und lassen sich unter „Gemerkt“ löschen.
+Kein Konto, kein Tracking, keine fremden Server. Schriften und Karten stecken in der Datei, und eine Content Security Policy verbietet der Seite Verbindungen nach außen. Namen, gemerkte und eigene Karten und der Satz fürs neue Jahr liegen nur im Browser und lassen sich unter „Gemerkt“ löschen.
 
 ## Entwickeln
 
