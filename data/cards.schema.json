@@ -4,7 +4,18 @@
   "title": "Deep Talk Couples — Card",
   "description": "A single question card. Used by all decks.",
   "type": "object",
-  "required": ["id", "deck", "category", "intensity", "question"],
+  "required": [
+    "id",
+    "deck",
+    "category",
+    "categoryLabel",
+    "categoryLabelEn",
+    "intensity",
+    "action",
+    "who",
+    "question",
+    "questionEn"
+  ],
   "additionalProperties": false,
   "properties": {
     "id": {
@@ -14,7 +25,11 @@
     },
     "deck": {
       "type": "string",
-      "enum": ["pt", "dt", "fr"],
+      "enum": [
+        "pt",
+        "dt",
+        "fr"
+      ],
       "description": "Deck code: pt=Pillow Talk, dt=Deep Talk, fr=Feuer"
     },
     "category": {
@@ -29,7 +44,7 @@
       "type": "integer",
       "minimum": 1,
       "maximum": 5,
-      "description": "1=leicht, 2=offen, 3=persönlich, 4=verletzlich, 5=kompromisslos"
+      "description": "1=leicht, 2=offen, 3=persönlich, 4=verletzlich, 5=explizit"
     },
     "action": {
       "type": "boolean",
@@ -39,7 +54,45 @@
     "question": {
       "type": "string",
       "minLength": 5,
-      "description": "The card's question or prompt text"
+      "description": "German text. With who=one, {p} becomes the other person's name (nominative/accusative) and {pd} the dative form"
+    },
+    "categoryLabelEn": {
+      "type": "string",
+      "description": "English category name"
+    },
+    "who": {
+      "type": "string",
+      "enum": [
+        "each",
+        "one",
+        "both"
+      ],
+      "description": "each=both answer in turn, one=the person whose turn it is acts, both=you do it together"
+    },
+    "questionEn": {
+      "type": "string",
+      "minLength": 5,
+      "description": "English text, same placeholders"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "couple",
+          "undress",
+          "blindfold",
+          "roleplay",
+          "closer"
+        ]
+      },
+      "description": "couple=needs shared history, undress/blindfold/roleplay=can be excluded before playing, closer=only ever dealt as the last card"
+    },
+    "seconds": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 900,
+      "description": "Shows a timer on the card"
     }
   }
 }
