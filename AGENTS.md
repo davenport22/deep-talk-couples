@@ -17,21 +17,23 @@ Couples conversation game — open source, self-hosted, privacy-first. Co-develo
 
 ```
 deep-talk-couples/
-├── src/                  # Production source
-│   └── talk-deeper-v3.html   # v3 baseline (single-file, runnable)
-├── data/                 # Extracted card content
-│   ├── cards.json           # All 292 cards (JSON)
-│   ├── cards.schema.json    # JSON Schema for validation
+├── index.html            # The game (single file, runnable, served by GitHub Pages)
+├── sw.js, manifest.webmanifest, assets/   # Offline support, icons, share image
+├── data/
+│   ├── cards.json           # All cards, DE + EN. Edit here, never in index.html
+│   ├── cards.schema.json    # Field definitions
 │   └── README.md
+├── tools/cards.mjs       # Checks the cards and embeds them into index.html
+├── src/
+│   └── talk-deeper-v3.html  # Earlier version, kept runnable
 ├── docs/                 # Design notes, vision, content guidelines
-├── .github/              # Issue templates, workflows
 └── AGENTS.md             # This file
 ```
 
 ## Code conventions
 
 - **v3 baseline** stays runnable at all times — don't break the single-file experience
-- **No build step** unless we explicitly decide on one in an issue
+- **No build step** unless we explicitly decide on one in an issue. After editing `data/cards.json`, run `node tools/cards.mjs` to check the cards and copy them into `index.html`
 - **No npm dependencies** without an issue explaining why
 - **Content changes** go through PR review (the cards are the product)
 - **Privacy non-negotiable**: no analytics, no remote calls, no third-party scripts
